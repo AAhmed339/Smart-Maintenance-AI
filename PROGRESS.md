@@ -71,6 +71,13 @@ Last updated: 2026-12-11. A copy of this file is placed in every project reposit
 - [x] README EN/AR, data README, GUIDE_AR, CAREER_CONTENT
 - [ ] Push to GitHub / public / Streamlit Cloud / PBIX (blocked: needs the owner)
 
+## Final packaging (2026-12-11)
+
+- GameScope-Analytics: added the missing Power BI build kit (`dashboards/powerbi/`) and `scripts/export_powerbi.py`. Nothing else was rebuilt.
+- ArabicDoc-AI is a document Q&A app, so it has no Power BI kit (no BI star schema). Evaluation is in its reports.
+- Each project zip holds every git-tracked file plus the `.git` history. Git-ignored files are left out: SQLite `.db` files (run `scripts/run_pipeline.py`) and raw downloads that the scripts fetch again from the documented source.
+- `All-Projects.zip` holds the five project zips and this file.
+
 ## Resume point
 
 All five projects are built and tested locally and delivered as zips. Remaining work needs the owner: GitHub repo creation (Administration: Read and write for the Claude GitHub App, or create the empty repos), public visibility, Streamlit Cloud deploys and building the PBIX files from the kits. When the repos exist: `git remote add origin https://github.com/AAhmed339/<repo>.git && git push -u origin main` in each project folder.
