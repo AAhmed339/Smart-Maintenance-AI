@@ -1,0 +1,26 @@
+﻿fault_code,fault_category,fault_category_ar,specialty
+NO_COOLING,No cooling,لا يوجد تبريد,HVAC
+REFRIG_LEAK,Refrigerant leak,تسرب غاز التبريد,HVAC
+NOISE_VIB,Noise / vibration,صوت أو اهتزاز,HVAC
+FILTER,Filter clogged,انسداد الفلتر,HVAC
+THERMOSTAT,Thermostat fault,عطل الثرموستات,HVAC
+WATER_LEAK,Water leak,تسرب مياه,HVAC
+LOW_PRESSURE,Low water pressure,ضعف ضغط المياه,Plumbing
+PIPE_LEAK,Pipe leak,تسرب في الأنابيب,Plumbing
+NO_HOT_WATER,No hot water,لا يوجد ماء حار,Plumbing
+BLOCKAGE,Drain blockage,انسداد تصريف,Plumbing
+ELEV_STUCK,Elevator stuck,توقف المصعد,Elevators
+ELEV_DOOR,Elevator door fault,عطل باب المصعد,Elevators
+ELEV_LEVEL,Elevator levelling,عدم استواء المصعد,Elevators
+GEN_START,Generator fails to start,المولد لا يعمل,Electrical
+POWER_OUT,Power outage,انقطاع الكهرباء,Electrical
+BREAKER_TRIP,Breaker tripping,فصل القاطع,Electrical
+SOCKET,Socket / switch fault,عطل مقبس أو مفتاح,Electrical
+LIGHTING,Lighting failure,عطل الإنارة,Electrical
+FALSE_ALARM,False fire alarm,إنذار حريق كاذب,Fire & Safety
+DETECTOR,Detector fault,عطل الكاشف,Fire & Safety
+PANEL_TROUBLE,Fire panel trouble,خلل لوحة الإنذار,Fire & Safety
+DOOR_LOCK,Door / lock,باب أو قفل,Civil
+CEILING,Ceiling / tiles,سقف أو بلاط,Civil
+WALL_PAINT,Wall / paint damage,تلف جدار أو دهان,Civil
+PM,Preventive maintenance,صيانة وقائية,All

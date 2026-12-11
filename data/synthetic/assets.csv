@@ -1,0 +1,593 @@
+asset_id,building_id,asset_class,asset_class_ar,specialty,install_year,criticality,pm_interval_days,replacement_cost_sar
+RUH-A-CHL-001,RUH-A,Chiller,مبرد مركزي,HVAC,2016,High,90,450000
+RUH-A-CHL-002,RUH-A,Chiller,مبرد مركزي,HVAC,2023,High,90,450000
+RUH-A-CHL-003,RUH-A,Chiller,مبرد مركزي,HVAC,2009,High,90,450000
+RUH-A-CHL-004,RUH-A,Chiller,مبرد مركزي,HVAC,2009,High,90,450000
+RUH-A-AHU-001,RUH-A,AHU,وحدة مناولة هواء,HVAC,2021,Medium,90,120000
+RUH-A-AHU-002,RUH-A,AHU,وحدة مناولة هواء,HVAC,2021,Medium,90,120000
+RUH-A-AHU-003,RUH-A,AHU,وحدة مناولة هواء,HVAC,2019,Medium,90,120000
+RUH-A-AHU-004,RUH-A,AHU,وحدة مناولة هواء,HVAC,2014,Medium,90,120000
+RUH-A-AHU-005,RUH-A,AHU,وحدة مناولة هواء,HVAC,2009,Medium,90,120000
+RUH-A-AHU-006,RUH-A,AHU,وحدة مناولة هواء,HVAC,2009,Medium,90,120000
+RUH-A-SAC-001,RUH-A,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+RUH-A-SAC-002,RUH-A,Split AC,مكيف سبليت,HVAC,2019,Low,120,6000
+RUH-A-SAC-003,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-004,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-005,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-006,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-007,RUH-A,Split AC,مكيف سبليت,HVAC,2013,Low,120,6000
+RUH-A-SAC-008,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-009,RUH-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+RUH-A-SAC-010,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-011,RUH-A,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+RUH-A-SAC-012,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-013,RUH-A,Split AC,مكيف سبليت,HVAC,2022,Low,120,6000
+RUH-A-SAC-014,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-015,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-016,RUH-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+RUH-A-SAC-017,RUH-A,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+RUH-A-SAC-018,RUH-A,Split AC,مكيف سبليت,HVAC,2018,Low,120,6000
+RUH-A-SAC-019,RUH-A,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+RUH-A-SAC-020,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-021,RUH-A,Split AC,مكيف سبليت,HVAC,2012,Low,120,6000
+RUH-A-SAC-022,RUH-A,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-A-SAC-023,RUH-A,Split AC,مكيف سبليت,HVAC,2021,Low,120,6000
+RUH-A-PMP-001,RUH-A,Pump,مضخة,Plumbing,2009,Medium,90,25000
+RUH-A-PMP-002,RUH-A,Pump,مضخة,Plumbing,2009,Medium,90,25000
+RUH-A-PMP-003,RUH-A,Pump,مضخة,Plumbing,2012,Medium,90,25000
+RUH-A-PMP-004,RUH-A,Pump,مضخة,Plumbing,2009,Medium,90,25000
+RUH-A-WHT-001,RUH-A,Water heater,سخان مياه,Plumbing,2009,Low,180,3000
+RUH-A-WHT-002,RUH-A,Water heater,سخان مياه,Plumbing,2009,Low,180,3000
+RUH-A-WHT-003,RUH-A,Water heater,سخان مياه,Plumbing,2009,Low,180,3000
+RUH-A-WHT-004,RUH-A,Water heater,سخان مياه,Plumbing,2009,Low,180,3000
+RUH-A-WHT-005,RUH-A,Water heater,سخان مياه,Plumbing,2016,Low,180,3000
+RUH-A-WHT-006,RUH-A,Water heater,سخان مياه,Plumbing,2009,Low,180,3000
+RUH-A-WHT-007,RUH-A,Water heater,سخان مياه,Plumbing,2009,Low,180,3000
+RUH-A-WHT-008,RUH-A,Water heater,سخان مياه,Plumbing,2009,Low,180,3000
+RUH-A-WHT-009,RUH-A,Water heater,سخان مياه,Plumbing,2009,Low,180,3000
+RUH-A-PLB-001,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+RUH-A-PLB-002,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+RUH-A-PLB-003,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+RUH-A-PLB-004,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+RUH-A-PLB-005,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2019,Low,180,0
+RUH-A-PLB-006,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+RUH-A-PLB-007,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2015,Low,180,0
+RUH-A-PLB-008,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2021,Low,180,0
+RUH-A-PLB-009,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2018,Low,180,0
+RUH-A-PLB-010,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2015,Low,180,0
+RUH-A-PLB-011,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+RUH-A-PLB-012,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+RUH-A-PLB-013,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+RUH-A-PLB-014,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+RUH-A-PLB-015,RUH-A,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+RUH-A-ELV-001,RUH-A,Elevator,مصعد,Elevators,2009,High,30,380000
+RUH-A-ELV-002,RUH-A,Elevator,مصعد,Elevators,2009,High,30,380000
+RUH-A-ELV-003,RUH-A,Elevator,مصعد,Elevators,2017,High,30,380000
+RUH-A-GEN-001,RUH-A,Generator,مولد احتياطي,Electrical,2009,High,60,300000
+RUH-A-EPN-001,RUH-A,Electrical panel,لوحة كهربائية,Electrical,2010,Medium,180,40000
+RUH-A-EPN-002,RUH-A,Electrical panel,لوحة كهربائية,Electrical,2009,Medium,180,40000
+RUH-A-EPN-003,RUH-A,Electrical panel,لوحة كهربائية,Electrical,2022,Medium,180,40000
+RUH-A-EPN-004,RUH-A,Electrical panel,لوحة كهربائية,Electrical,2013,Medium,180,40000
+RUH-A-EPN-005,RUH-A,Electrical panel,لوحة كهربائية,Electrical,2009,Medium,180,40000
+RUH-A-EPN-006,RUH-A,Electrical panel,لوحة كهربائية,Electrical,2012,Medium,180,40000
+RUH-A-EPN-007,RUH-A,Electrical panel,لوحة كهربائية,Electrical,2018,Medium,180,40000
+RUH-A-EPN-008,RUH-A,Electrical panel,لوحة كهربائية,Electrical,2013,Medium,180,40000
+RUH-A-LGT-001,RUH-A,Lighting zone,منطقة إنارة,Electrical,2010,Low,365,0
+RUH-A-LGT-002,RUH-A,Lighting zone,منطقة إنارة,Electrical,2017,Low,365,0
+RUH-A-LGT-003,RUH-A,Lighting zone,منطقة إنارة,Electrical,2014,Low,365,0
+RUH-A-LGT-004,RUH-A,Lighting zone,منطقة إنارة,Electrical,2023,Low,365,0
+RUH-A-LGT-005,RUH-A,Lighting zone,منطقة إنارة,Electrical,2009,Low,365,0
+RUH-A-LGT-006,RUH-A,Lighting zone,منطقة إنارة,Electrical,2009,Low,365,0
+RUH-A-LGT-007,RUH-A,Lighting zone,منطقة إنارة,Electrical,2016,Low,365,0
+RUH-A-LGT-008,RUH-A,Lighting zone,منطقة إنارة,Electrical,2009,Low,365,0
+RUH-A-LGT-009,RUH-A,Lighting zone,منطقة إنارة,Electrical,2009,Low,365,0
+RUH-A-LGT-010,RUH-A,Lighting zone,منطقة إنارة,Electrical,2023,Low,365,0
+RUH-A-LGT-011,RUH-A,Lighting zone,منطقة إنارة,Electrical,2023,Low,365,0
+RUH-A-FAP-001,RUH-A,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2009,High,90,60000
+RUH-A-FAP-002,RUH-A,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2009,High,90,60000
+RUH-A-FAP-003,RUH-A,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2022,High,90,60000
+RUH-A-FAB-001,RUH-A,Building fabric,هيكل المبنى,Civil,2009,Low,365,0
+RUH-A-FAB-002,RUH-A,Building fabric,هيكل المبنى,Civil,2023,Low,365,0
+RUH-A-FAB-003,RUH-A,Building fabric,هيكل المبنى,Civil,2020,Low,365,0
+RUH-A-FAB-004,RUH-A,Building fabric,هيكل المبنى,Civil,2009,Low,365,0
+RUH-A-FAB-005,RUH-A,Building fabric,هيكل المبنى,Civil,2009,Low,365,0
+RUH-A-FAB-006,RUH-A,Building fabric,هيكل المبنى,Civil,2013,Low,365,0
+RUH-A-FAB-007,RUH-A,Building fabric,هيكل المبنى,Civil,2009,Low,365,0
+RUH-A-FAB-008,RUH-A,Building fabric,هيكل المبنى,Civil,2013,Low,365,0
+RUH-A-FAB-009,RUH-A,Building fabric,هيكل المبنى,Civil,2016,Low,365,0
+RUH-B-CHL-001,RUH-B,Chiller,مبرد مركزي,HVAC,2022,High,90,450000
+RUH-B-AHU-001,RUH-B,AHU,وحدة مناولة هواء,HVAC,2022,Medium,90,120000
+RUH-B-AHU-002,RUH-B,AHU,وحدة مناولة هواء,HVAC,2016,Medium,90,120000
+RUH-B-SAC-001,RUH-B,Split AC,مكيف سبليت,HVAC,2019,Low,120,6000
+RUH-B-SAC-002,RUH-B,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+RUH-B-SAC-003,RUH-B,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-B-SAC-004,RUH-B,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+RUH-B-SAC-005,RUH-B,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-B-SAC-006,RUH-B,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-B-SAC-007,RUH-B,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+RUH-B-SAC-008,RUH-B,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+RUH-B-SAC-009,RUH-B,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+RUH-B-SAC-010,RUH-B,Split AC,مكيف سبليت,HVAC,2019,Low,120,6000
+RUH-B-SAC-011,RUH-B,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-B-SAC-012,RUH-B,Split AC,مكيف سبليت,HVAC,2021,Low,120,6000
+RUH-B-SAC-013,RUH-B,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-B-SAC-014,RUH-B,Split AC,مكيف سبليت,HVAC,2019,Low,120,6000
+RUH-B-SAC-015,RUH-B,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+RUH-B-SAC-016,RUH-B,Split AC,مكيف سبليت,HVAC,2023,Low,120,6000
+RUH-B-SAC-017,RUH-B,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-B-SAC-018,RUH-B,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-B-SAC-019,RUH-B,Split AC,مكيف سبليت,HVAC,2018,Low,120,6000
+RUH-B-SAC-020,RUH-B,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-B-SAC-021,RUH-B,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-B-SAC-022,RUH-B,Split AC,مكيف سبليت,HVAC,2018,Low,120,6000
+RUH-B-SAC-023,RUH-B,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+RUH-B-SAC-024,RUH-B,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-B-PMP-001,RUH-B,Pump,مضخة,Plumbing,2016,Medium,90,25000
+RUH-B-WHT-001,RUH-B,Water heater,سخان مياه,Plumbing,2016,Low,180,3000
+RUH-B-WHT-002,RUH-B,Water heater,سخان مياه,Plumbing,2016,Low,180,3000
+RUH-B-WHT-003,RUH-B,Water heater,سخان مياه,Plumbing,2016,Low,180,3000
+RUH-B-PLB-001,RUH-B,Plumbing zone,شبكة سباكة,Plumbing,2016,Low,180,0
+RUH-B-PLB-002,RUH-B,Plumbing zone,شبكة سباكة,Plumbing,2021,Low,180,0
+RUH-B-PLB-003,RUH-B,Plumbing zone,شبكة سباكة,Plumbing,2016,Low,180,0
+RUH-B-PLB-004,RUH-B,Plumbing zone,شبكة سباكة,Plumbing,2016,Low,180,0
+RUH-B-PLB-005,RUH-B,Plumbing zone,شبكة سباكة,Plumbing,2016,Low,180,0
+RUH-B-ELV-001,RUH-B,Elevator,مصعد,Elevators,2016,High,30,380000
+RUH-B-ELV-002,RUH-B,Elevator,مصعد,Elevators,2016,High,30,380000
+RUH-B-GEN-001,RUH-B,Generator,مولد احتياطي,Electrical,2016,High,60,300000
+RUH-B-EPN-001,RUH-B,Electrical panel,لوحة كهربائية,Electrical,2023,Medium,180,40000
+RUH-B-EPN-002,RUH-B,Electrical panel,لوحة كهربائية,Electrical,2016,Medium,180,40000
+RUH-B-EPN-003,RUH-B,Electrical panel,لوحة كهربائية,Electrical,2019,Medium,180,40000
+RUH-B-EPN-004,RUH-B,Electrical panel,لوحة كهربائية,Electrical,2016,Medium,180,40000
+RUH-B-EPN-005,RUH-B,Electrical panel,لوحة كهربائية,Electrical,2016,Medium,180,40000
+RUH-B-EPN-006,RUH-B,Electrical panel,لوحة كهربائية,Electrical,2016,Medium,180,40000
+RUH-B-EPN-007,RUH-B,Electrical panel,لوحة كهربائية,Electrical,2016,Medium,180,40000
+RUH-B-EPN-008,RUH-B,Electrical panel,لوحة كهربائية,Electrical,2016,Medium,180,40000
+RUH-B-EPN-009,RUH-B,Electrical panel,لوحة كهربائية,Electrical,2016,Medium,180,40000
+RUH-B-LGT-001,RUH-B,Lighting zone,منطقة إنارة,Electrical,2020,Low,365,0
+RUH-B-LGT-002,RUH-B,Lighting zone,منطقة إنارة,Electrical,2016,Low,365,0
+RUH-B-LGT-003,RUH-B,Lighting zone,منطقة إنارة,Electrical,2016,Low,365,0
+RUH-B-LGT-004,RUH-B,Lighting zone,منطقة إنارة,Electrical,2020,Low,365,0
+RUH-B-LGT-005,RUH-B,Lighting zone,منطقة إنارة,Electrical,2020,Low,365,0
+RUH-B-LGT-006,RUH-B,Lighting zone,منطقة إنارة,Electrical,2016,Low,365,0
+RUH-B-LGT-007,RUH-B,Lighting zone,منطقة إنارة,Electrical,2023,Low,365,0
+RUH-B-LGT-008,RUH-B,Lighting zone,منطقة إنارة,Electrical,2023,Low,365,0
+RUH-B-LGT-009,RUH-B,Lighting zone,منطقة إنارة,Electrical,2019,Low,365,0
+RUH-B-LGT-010,RUH-B,Lighting zone,منطقة إنارة,Electrical,2022,Low,365,0
+RUH-B-LGT-011,RUH-B,Lighting zone,منطقة إنارة,Electrical,2016,Low,365,0
+RUH-B-LGT-012,RUH-B,Lighting zone,منطقة إنارة,Electrical,2016,Low,365,0
+RUH-B-LGT-013,RUH-B,Lighting zone,منطقة إنارة,Electrical,2016,Low,365,0
+RUH-B-LGT-014,RUH-B,Lighting zone,منطقة إنارة,Electrical,2020,Low,365,0
+RUH-B-FAP-001,RUH-B,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2021,High,90,60000
+RUH-B-FAB-001,RUH-B,Building fabric,هيكل المبنى,Civil,2020,Low,365,0
+RUH-B-FAB-002,RUH-B,Building fabric,هيكل المبنى,Civil,2021,Low,365,0
+RUH-B-FAB-003,RUH-B,Building fabric,هيكل المبنى,Civil,2019,Low,365,0
+RUH-B-FAB-004,RUH-B,Building fabric,هيكل المبنى,Civil,2021,Low,365,0
+RUH-B-FAB-005,RUH-B,Building fabric,هيكل المبنى,Civil,2018,Low,365,0
+RUH-B-FAB-006,RUH-B,Building fabric,هيكل المبنى,Civil,2016,Low,365,0
+RUH-C-CHL-001,RUH-C,Chiller,مبرد مركزي,HVAC,2019,High,90,450000
+RUH-C-AHU-001,RUH-C,AHU,وحدة مناولة هواء,HVAC,2019,High,90,120000
+RUH-C-SAC-001,RUH-C,Split AC,مكيف سبليت,HVAC,2023,High,120,6000
+RUH-C-SAC-002,RUH-C,Split AC,مكيف سبليت,HVAC,2019,High,120,6000
+RUH-C-SAC-003,RUH-C,Split AC,مكيف سبليت,HVAC,2019,High,120,6000
+RUH-C-SAC-004,RUH-C,Split AC,مكيف سبليت,HVAC,2019,High,120,6000
+RUH-C-SAC-005,RUH-C,Split AC,مكيف سبليت,HVAC,2019,High,120,6000
+RUH-C-SAC-006,RUH-C,Split AC,مكيف سبليت,HVAC,2019,High,120,6000
+RUH-C-SAC-007,RUH-C,Split AC,مكيف سبليت,HVAC,2020,High,120,6000
+RUH-C-SAC-008,RUH-C,Split AC,مكيف سبليت,HVAC,2021,High,120,6000
+RUH-C-SAC-009,RUH-C,Split AC,مكيف سبليت,HVAC,2019,High,120,6000
+RUH-C-SAC-010,RUH-C,Split AC,مكيف سبليت,HVAC,2022,High,120,6000
+RUH-C-SAC-011,RUH-C,Split AC,مكيف سبليت,HVAC,2019,High,120,6000
+RUH-C-SAC-012,RUH-C,Split AC,مكيف سبليت,HVAC,2022,High,120,6000
+RUH-C-SAC-013,RUH-C,Split AC,مكيف سبليت,HVAC,2023,High,120,6000
+RUH-C-SAC-014,RUH-C,Split AC,مكيف سبليت,HVAC,2022,High,120,6000
+RUH-C-PMP-001,RUH-C,Pump,مضخة,Plumbing,2019,High,90,25000
+RUH-C-WHT-001,RUH-C,Water heater,سخان مياه,Plumbing,2019,High,180,3000
+RUH-C-PLB-001,RUH-C,Plumbing zone,شبكة سباكة,Plumbing,2019,High,180,0
+RUH-C-PLB-002,RUH-C,Plumbing zone,شبكة سباكة,Plumbing,2019,High,180,0
+RUH-C-ELV-001,RUH-C,Elevator,مصعد,Elevators,2019,High,30,380000
+RUH-C-GEN-001,RUH-C,Generator,مولد احتياطي,Electrical,2022,High,60,300000
+RUH-C-EPN-001,RUH-C,Electrical panel,لوحة كهربائية,Electrical,2019,High,180,40000
+RUH-C-EPN-002,RUH-C,Electrical panel,لوحة كهربائية,Electrical,2019,High,180,40000
+RUH-C-EPN-003,RUH-C,Electrical panel,لوحة كهربائية,Electrical,2019,High,180,40000
+RUH-C-LGT-001,RUH-C,Lighting zone,منطقة إنارة,Electrical,2019,High,365,0
+RUH-C-LGT-002,RUH-C,Lighting zone,منطقة إنارة,Electrical,2020,High,365,0
+RUH-C-LGT-003,RUH-C,Lighting zone,منطقة إنارة,Electrical,2019,High,365,0
+RUH-C-LGT-004,RUH-C,Lighting zone,منطقة إنارة,Electrical,2022,High,365,0
+RUH-C-FAP-001,RUH-C,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2020,High,90,60000
+RUH-C-FAB-001,RUH-C,Building fabric,هيكل المبنى,Civil,2019,High,365,0
+RUH-D-CHL-001,RUH-D,Chiller,مبرد مركزي,HVAC,2006,High,90,450000
+RUH-D-CHL-002,RUH-D,Chiller,مبرد مركزي,HVAC,2016,High,90,450000
+RUH-D-CHL-003,RUH-D,Chiller,مبرد مركزي,HVAC,2015,High,90,450000
+RUH-D-AHU-001,RUH-D,AHU,وحدة مناولة هواء,HVAC,2006,Medium,90,120000
+RUH-D-AHU-002,RUH-D,AHU,وحدة مناولة هواء,HVAC,2006,Medium,90,120000
+RUH-D-AHU-003,RUH-D,AHU,وحدة مناولة هواء,HVAC,2006,Medium,90,120000
+RUH-D-AHU-004,RUH-D,AHU,وحدة مناولة هواء,HVAC,2017,Medium,90,120000
+RUH-D-AHU-005,RUH-D,AHU,وحدة مناولة هواء,HVAC,2013,Medium,90,120000
+RUH-D-AHU-006,RUH-D,AHU,وحدة مناولة هواء,HVAC,2006,Medium,90,120000
+RUH-D-SAC-001,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-002,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-003,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-004,RUH-D,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+RUH-D-SAC-005,RUH-D,Split AC,مكيف سبليت,HVAC,2010,Low,120,6000
+RUH-D-SAC-006,RUH-D,Split AC,مكيف سبليت,HVAC,2016,Low,120,6000
+RUH-D-SAC-007,RUH-D,Split AC,مكيف سبليت,HVAC,2018,Low,120,6000
+RUH-D-SAC-008,RUH-D,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+RUH-D-SAC-009,RUH-D,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+RUH-D-SAC-010,RUH-D,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+RUH-D-SAC-011,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-012,RUH-D,Split AC,مكيف سبليت,HVAC,2023,Low,120,6000
+RUH-D-SAC-013,RUH-D,Split AC,مكيف سبليت,HVAC,2015,Low,120,6000
+RUH-D-SAC-014,RUH-D,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+RUH-D-SAC-015,RUH-D,Split AC,مكيف سبليت,HVAC,2022,Low,120,6000
+RUH-D-SAC-016,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-017,RUH-D,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+RUH-D-SAC-018,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-019,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-020,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-021,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-022,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-023,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-SAC-024,RUH-D,Split AC,مكيف سبليت,HVAC,2006,Low,120,6000
+RUH-D-PMP-001,RUH-D,Pump,مضخة,Plumbing,2019,Medium,90,25000
+RUH-D-PMP-002,RUH-D,Pump,مضخة,Plumbing,2006,Medium,90,25000
+RUH-D-PMP-003,RUH-D,Pump,مضخة,Plumbing,2008,Medium,90,25000
+RUH-D-WHT-001,RUH-D,Water heater,سخان مياه,Plumbing,2018,Low,180,3000
+RUH-D-WHT-002,RUH-D,Water heater,سخان مياه,Plumbing,2006,Low,180,3000
+RUH-D-WHT-003,RUH-D,Water heater,سخان مياه,Plumbing,2018,Low,180,3000
+RUH-D-WHT-004,RUH-D,Water heater,سخان مياه,Plumbing,2008,Low,180,3000
+RUH-D-WHT-005,RUH-D,Water heater,سخان مياه,Plumbing,2023,Low,180,3000
+RUH-D-WHT-006,RUH-D,Water heater,سخان مياه,Plumbing,2016,Low,180,3000
+RUH-D-WHT-007,RUH-D,Water heater,سخان مياه,Plumbing,2006,Low,180,3000
+RUH-D-PLB-001,RUH-D,Plumbing zone,شبكة سباكة,Plumbing,2006,Low,180,0
+RUH-D-PLB-002,RUH-D,Plumbing zone,شبكة سباكة,Plumbing,2006,Low,180,0
+RUH-D-PLB-003,RUH-D,Plumbing zone,شبكة سباكة,Plumbing,2006,Low,180,0
+RUH-D-PLB-004,RUH-D,Plumbing zone,شبكة سباكة,Plumbing,2006,Low,180,0
+RUH-D-PLB-005,RUH-D,Plumbing zone,شبكة سباكة,Plumbing,2006,Low,180,0
+RUH-D-PLB-006,RUH-D,Plumbing zone,شبكة سباكة,Plumbing,2010,Low,180,0
+RUH-D-PLB-007,RUH-D,Plumbing zone,شبكة سباكة,Plumbing,2010,Low,180,0
+RUH-D-ELV-001,RUH-D,Elevator,مصعد,Elevators,2019,High,30,380000
+RUH-D-ELV-002,RUH-D,Elevator,مصعد,Elevators,2006,High,30,380000
+RUH-D-ELV-003,RUH-D,Elevator,مصعد,Elevators,2006,High,30,380000
+RUH-D-GEN-001,RUH-D,Generator,مولد احتياطي,Electrical,2021,High,60,300000
+RUH-D-GEN-002,RUH-D,Generator,مولد احتياطي,Electrical,2011,High,60,300000
+RUH-D-EPN-001,RUH-D,Electrical panel,لوحة كهربائية,Electrical,2016,Medium,180,40000
+RUH-D-EPN-002,RUH-D,Electrical panel,لوحة كهربائية,Electrical,2006,Medium,180,40000
+RUH-D-EPN-003,RUH-D,Electrical panel,لوحة كهربائية,Electrical,2006,Medium,180,40000
+RUH-D-EPN-004,RUH-D,Electrical panel,لوحة كهربائية,Electrical,2006,Medium,180,40000
+RUH-D-LGT-001,RUH-D,Lighting zone,منطقة إنارة,Electrical,2006,Low,365,0
+RUH-D-LGT-002,RUH-D,Lighting zone,منطقة إنارة,Electrical,2006,Low,365,0
+RUH-D-LGT-003,RUH-D,Lighting zone,منطقة إنارة,Electrical,2006,Low,365,0
+RUH-D-LGT-004,RUH-D,Lighting zone,منطقة إنارة,Electrical,2009,Low,365,0
+RUH-D-LGT-005,RUH-D,Lighting zone,منطقة إنارة,Electrical,2018,Low,365,0
+RUH-D-LGT-006,RUH-D,Lighting zone,منطقة إنارة,Electrical,2006,Low,365,0
+RUH-D-LGT-007,RUH-D,Lighting zone,منطقة إنارة,Electrical,2017,Low,365,0
+RUH-D-LGT-008,RUH-D,Lighting zone,منطقة إنارة,Electrical,2017,Low,365,0
+RUH-D-LGT-009,RUH-D,Lighting zone,منطقة إنارة,Electrical,2022,Low,365,0
+RUH-D-LGT-010,RUH-D,Lighting zone,منطقة إنارة,Electrical,2017,Low,365,0
+RUH-D-LGT-011,RUH-D,Lighting zone,منطقة إنارة,Electrical,2006,Low,365,0
+RUH-D-LGT-012,RUH-D,Lighting zone,منطقة إنارة,Electrical,2006,Low,365,0
+RUH-D-LGT-013,RUH-D,Lighting zone,منطقة إنارة,Electrical,2019,Low,365,0
+RUH-D-LGT-014,RUH-D,Lighting zone,منطقة إنارة,Electrical,2023,Low,365,0
+RUH-D-LGT-015,RUH-D,Lighting zone,منطقة إنارة,Electrical,2017,Low,365,0
+RUH-D-LGT-016,RUH-D,Lighting zone,منطقة إنارة,Electrical,2008,Low,365,0
+RUH-D-LGT-017,RUH-D,Lighting zone,منطقة إنارة,Electrical,2011,Low,365,0
+RUH-D-FAP-001,RUH-D,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2006,High,90,60000
+RUH-D-FAB-001,RUH-D,Building fabric,هيكل المبنى,Civil,2006,Low,365,0
+RUH-D-FAB-002,RUH-D,Building fabric,هيكل المبنى,Civil,2006,Low,365,0
+RUH-D-FAB-003,RUH-D,Building fabric,هيكل المبنى,Civil,2006,Low,365,0
+RUH-D-FAB-004,RUH-D,Building fabric,هيكل المبنى,Civil,2019,Low,365,0
+RUH-D-FAB-005,RUH-D,Building fabric,هيكل المبنى,Civil,2018,Low,365,0
+RUH-D-FAB-006,RUH-D,Building fabric,هيكل المبنى,Civil,2019,Low,365,0
+RUH-D-FAB-007,RUH-D,Building fabric,هيكل المبنى,Civil,2006,Low,365,0
+RUH-D-FAB-008,RUH-D,Building fabric,هيكل المبنى,Civil,2022,Low,365,0
+RUH-D-FAB-009,RUH-D,Building fabric,هيكل المبنى,Civil,2010,Low,365,0
+RUH-D-FAB-010,RUH-D,Building fabric,هيكل المبنى,Civil,2013,Low,365,0
+RUH-D-FAB-011,RUH-D,Building fabric,هيكل المبنى,Civil,2006,Low,365,0
+RUH-D-FAB-012,RUH-D,Building fabric,هيكل المبنى,Civil,2006,Low,365,0
+JED-A-CHL-001,JED-A,Chiller,مبرد مركزي,HVAC,2011,High,90,450000
+JED-A-CHL-002,JED-A,Chiller,مبرد مركزي,HVAC,2017,High,90,450000
+JED-A-AHU-001,JED-A,AHU,وحدة مناولة هواء,HVAC,2011,Medium,90,120000
+JED-A-AHU-002,JED-A,AHU,وحدة مناولة هواء,HVAC,2019,Medium,90,120000
+JED-A-AHU-003,JED-A,AHU,وحدة مناولة هواء,HVAC,2015,Medium,90,120000
+JED-A-AHU-004,JED-A,AHU,وحدة مناولة هواء,HVAC,2011,Medium,90,120000
+JED-A-AHU-005,JED-A,AHU,وحدة مناولة هواء,HVAC,2011,Medium,90,120000
+JED-A-SAC-001,JED-A,Split AC,مكيف سبليت,HVAC,2013,Low,120,6000
+JED-A-SAC-002,JED-A,Split AC,مكيف سبليت,HVAC,2023,Low,120,6000
+JED-A-SAC-003,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-004,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-005,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-006,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-007,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-008,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-009,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-010,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-011,JED-A,Split AC,مكيف سبليت,HVAC,2022,Low,120,6000
+JED-A-SAC-012,JED-A,Split AC,مكيف سبليت,HVAC,2023,Low,120,6000
+JED-A-SAC-013,JED-A,Split AC,مكيف سبليت,HVAC,2023,Low,120,6000
+JED-A-SAC-014,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-015,JED-A,Split AC,مكيف سبليت,HVAC,2018,Low,120,6000
+JED-A-SAC-016,JED-A,Split AC,مكيف سبليت,HVAC,2015,Low,120,6000
+JED-A-SAC-017,JED-A,Split AC,مكيف سبليت,HVAC,2023,Low,120,6000
+JED-A-SAC-018,JED-A,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+JED-A-SAC-019,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-020,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-021,JED-A,Split AC,مكيف سبليت,HVAC,2013,Low,120,6000
+JED-A-SAC-022,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-SAC-023,JED-A,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+JED-A-PMP-001,JED-A,Pump,مضخة,Plumbing,2018,Medium,90,25000
+JED-A-PMP-002,JED-A,Pump,مضخة,Plumbing,2015,Medium,90,25000
+JED-A-PMP-003,JED-A,Pump,مضخة,Plumbing,2012,Medium,90,25000
+JED-A-PMP-004,JED-A,Pump,مضخة,Plumbing,2011,Medium,90,25000
+JED-A-PMP-005,JED-A,Pump,مضخة,Plumbing,2011,Medium,90,25000
+JED-A-PMP-006,JED-A,Pump,مضخة,Plumbing,2011,Medium,90,25000
+JED-A-PMP-007,JED-A,Pump,مضخة,Plumbing,2011,Medium,90,25000
+JED-A-PMP-008,JED-A,Pump,مضخة,Plumbing,2011,Medium,90,25000
+JED-A-WHT-001,JED-A,Water heater,سخان مياه,Plumbing,2011,Low,180,3000
+JED-A-WHT-002,JED-A,Water heater,سخان مياه,Plumbing,2021,Low,180,3000
+JED-A-WHT-003,JED-A,Water heater,سخان مياه,Plumbing,2011,Low,180,3000
+JED-A-WHT-004,JED-A,Water heater,سخان مياه,Plumbing,2011,Low,180,3000
+JED-A-PLB-001,JED-A,Plumbing zone,شبكة سباكة,Plumbing,2011,Low,180,0
+JED-A-PLB-002,JED-A,Plumbing zone,شبكة سباكة,Plumbing,2011,Low,180,0
+JED-A-PLB-003,JED-A,Plumbing zone,شبكة سباكة,Plumbing,2011,Low,180,0
+JED-A-ELV-001,JED-A,Elevator,مصعد,Elevators,2011,High,30,380000
+JED-A-ELV-002,JED-A,Elevator,مصعد,Elevators,2011,High,30,380000
+JED-A-ELV-003,JED-A,Elevator,مصعد,Elevators,2011,High,30,380000
+JED-A-GEN-001,JED-A,Generator,مولد احتياطي,Electrical,2019,High,60,300000
+JED-A-EPN-001,JED-A,Electrical panel,لوحة كهربائية,Electrical,2011,Medium,180,40000
+JED-A-EPN-002,JED-A,Electrical panel,لوحة كهربائية,Electrical,2011,Medium,180,40000
+JED-A-EPN-003,JED-A,Electrical panel,لوحة كهربائية,Electrical,2011,Medium,180,40000
+JED-A-LGT-001,JED-A,Lighting zone,منطقة إنارة,Electrical,2011,Low,365,0
+JED-A-LGT-002,JED-A,Lighting zone,منطقة إنارة,Electrical,2013,Low,365,0
+JED-A-LGT-003,JED-A,Lighting zone,منطقة إنارة,Electrical,2011,Low,365,0
+JED-A-LGT-004,JED-A,Lighting zone,منطقة إنارة,Electrical,2014,Low,365,0
+JED-A-LGT-005,JED-A,Lighting zone,منطقة إنارة,Electrical,2011,Low,365,0
+JED-A-LGT-006,JED-A,Lighting zone,منطقة إنارة,Electrical,2022,Low,365,0
+JED-A-LGT-007,JED-A,Lighting zone,منطقة إنارة,Electrical,2011,Low,365,0
+JED-A-LGT-008,JED-A,Lighting zone,منطقة إنارة,Electrical,2011,Low,365,0
+JED-A-LGT-009,JED-A,Lighting zone,منطقة إنارة,Electrical,2022,Low,365,0
+JED-A-LGT-010,JED-A,Lighting zone,منطقة إنارة,Electrical,2011,Low,365,0
+JED-A-LGT-011,JED-A,Lighting zone,منطقة إنارة,Electrical,2023,Low,365,0
+JED-A-LGT-012,JED-A,Lighting zone,منطقة إنارة,Electrical,2012,Low,365,0
+JED-A-LGT-013,JED-A,Lighting zone,منطقة إنارة,Electrical,2015,Low,365,0
+JED-A-FAP-001,JED-A,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2011,High,90,60000
+JED-A-FAB-001,JED-A,Building fabric,هيكل المبنى,Civil,2011,Low,365,0
+JED-A-FAB-002,JED-A,Building fabric,هيكل المبنى,Civil,2019,Low,365,0
+JED-A-FAB-003,JED-A,Building fabric,هيكل المبنى,Civil,2020,Low,365,0
+JED-B-CHL-001,JED-B,Chiller,مبرد مركزي,HVAC,2015,High,90,450000
+JED-B-AHU-001,JED-B,AHU,وحدة مناولة هواء,HVAC,2014,Medium,90,120000
+JED-B-SAC-001,JED-B,Split AC,مكيف سبليت,HVAC,2021,Low,120,6000
+JED-B-SAC-002,JED-B,Split AC,مكيف سبليت,HVAC,2014,Low,120,6000
+JED-B-SAC-003,JED-B,Split AC,مكيف سبليت,HVAC,2023,Low,120,6000
+JED-B-SAC-004,JED-B,Split AC,مكيف سبليت,HVAC,2014,Low,120,6000
+JED-B-SAC-005,JED-B,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+JED-B-SAC-006,JED-B,Split AC,مكيف سبليت,HVAC,2015,Low,120,6000
+JED-B-SAC-007,JED-B,Split AC,مكيف سبليت,HVAC,2018,Low,120,6000
+JED-B-SAC-008,JED-B,Split AC,مكيف سبليت,HVAC,2014,Low,120,6000
+JED-B-SAC-009,JED-B,Split AC,مكيف سبليت,HVAC,2021,Low,120,6000
+JED-B-SAC-010,JED-B,Split AC,مكيف سبليت,HVAC,2014,Low,120,6000
+JED-B-SAC-011,JED-B,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+JED-B-SAC-012,JED-B,Split AC,مكيف سبليت,HVAC,2014,Low,120,6000
+JED-B-SAC-013,JED-B,Split AC,مكيف سبليت,HVAC,2014,Low,120,6000
+JED-B-PMP-001,JED-B,Pump,مضخة,Plumbing,2019,Medium,90,25000
+JED-B-WHT-001,JED-B,Water heater,سخان مياه,Plumbing,2021,Low,180,3000
+JED-B-WHT-002,JED-B,Water heater,سخان مياه,Plumbing,2019,Low,180,3000
+JED-B-WHT-003,JED-B,Water heater,سخان مياه,Plumbing,2015,Low,180,3000
+JED-B-PLB-001,JED-B,Plumbing zone,شبكة سباكة,Plumbing,2018,Low,180,0
+JED-B-ELV-001,JED-B,Elevator,مصعد,Elevators,2023,High,30,380000
+JED-B-GEN-001,JED-B,Generator,مولد احتياطي,Electrical,2014,High,60,300000
+JED-B-EPN-001,JED-B,Electrical panel,لوحة كهربائية,Electrical,2020,Medium,180,40000
+JED-B-EPN-002,JED-B,Electrical panel,لوحة كهربائية,Electrical,2015,Medium,180,40000
+JED-B-LGT-001,JED-B,Lighting zone,منطقة إنارة,Electrical,2014,Low,365,0
+JED-B-LGT-002,JED-B,Lighting zone,منطقة إنارة,Electrical,2021,Low,365,0
+JED-B-LGT-003,JED-B,Lighting zone,منطقة إنارة,Electrical,2014,Low,365,0
+JED-B-LGT-004,JED-B,Lighting zone,منطقة إنارة,Electrical,2019,Low,365,0
+JED-B-LGT-005,JED-B,Lighting zone,منطقة إنارة,Electrical,2020,Low,365,0
+JED-B-FAP-001,JED-B,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2014,High,90,60000
+JED-B-FAB-001,JED-B,Building fabric,هيكل المبنى,Civil,2014,Low,365,0
+JED-C-AHU-001,JED-C,AHU,وحدة مناولة هواء,HVAC,2023,Medium,90,120000
+JED-C-AHU-002,JED-C,AHU,وحدة مناولة هواء,HVAC,2003,Medium,90,120000
+JED-C-AHU-003,JED-C,AHU,وحدة مناولة هواء,HVAC,2003,Medium,90,120000
+JED-C-SAC-001,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-002,JED-C,Split AC,مكيف سبليت,HVAC,2005,Low,120,6000
+JED-C-SAC-003,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-004,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-005,JED-C,Split AC,مكيف سبليت,HVAC,2007,Low,120,6000
+JED-C-SAC-006,JED-C,Split AC,مكيف سبليت,HVAC,2005,Low,120,6000
+JED-C-SAC-007,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-008,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-009,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-010,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-011,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-012,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-013,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-014,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-015,JED-C,Split AC,مكيف سبليت,HVAC,2003,Low,120,6000
+JED-C-SAC-016,JED-C,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+JED-C-SAC-017,JED-C,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+JED-C-PMP-001,JED-C,Pump,مضخة,Plumbing,2003,Medium,90,25000
+JED-C-PMP-002,JED-C,Pump,مضخة,Plumbing,2022,Medium,90,25000
+JED-C-PMP-003,JED-C,Pump,مضخة,Plumbing,2003,Medium,90,25000
+JED-C-WHT-001,JED-C,Water heater,سخان مياه,Plumbing,2012,Low,180,3000
+JED-C-WHT-002,JED-C,Water heater,سخان مياه,Plumbing,2006,Low,180,3000
+JED-C-WHT-003,JED-C,Water heater,سخان مياه,Plumbing,2003,Low,180,3000
+JED-C-WHT-004,JED-C,Water heater,سخان مياه,Plumbing,2003,Low,180,3000
+JED-C-PLB-001,JED-C,Plumbing zone,شبكة سباكة,Plumbing,2011,Low,180,0
+JED-C-PLB-002,JED-C,Plumbing zone,شبكة سباكة,Plumbing,2003,Low,180,0
+JED-C-PLB-003,JED-C,Plumbing zone,شبكة سباكة,Plumbing,2003,Low,180,0
+JED-C-PLB-004,JED-C,Plumbing zone,شبكة سباكة,Plumbing,2003,Low,180,0
+JED-C-PLB-005,JED-C,Plumbing zone,شبكة سباكة,Plumbing,2021,Low,180,0
+JED-C-PLB-006,JED-C,Plumbing zone,شبكة سباكة,Plumbing,2017,Low,180,0
+JED-C-PLB-007,JED-C,Plumbing zone,شبكة سباكة,Plumbing,2018,Low,180,0
+JED-C-ELV-001,JED-C,Elevator,مصعد,Elevators,2003,High,30,380000
+JED-C-GEN-001,JED-C,Generator,مولد احتياطي,Electrical,2003,High,60,300000
+JED-C-EPN-001,JED-C,Electrical panel,لوحة كهربائية,Electrical,2003,Medium,180,40000
+JED-C-EPN-002,JED-C,Electrical panel,لوحة كهربائية,Electrical,2010,Medium,180,40000
+JED-C-EPN-003,JED-C,Electrical panel,لوحة كهربائية,Electrical,2003,Medium,180,40000
+JED-C-EPN-004,JED-C,Electrical panel,لوحة كهربائية,Electrical,2003,Medium,180,40000
+JED-C-EPN-005,JED-C,Electrical panel,لوحة كهربائية,Electrical,2023,Medium,180,40000
+JED-C-LGT-001,JED-C,Lighting zone,منطقة إنارة,Electrical,2003,Low,365,0
+JED-C-LGT-002,JED-C,Lighting zone,منطقة إنارة,Electrical,2022,Low,365,0
+JED-C-LGT-003,JED-C,Lighting zone,منطقة إنارة,Electrical,2003,Low,365,0
+JED-C-FAP-001,JED-C,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2003,High,90,60000
+JED-C-FAB-001,JED-C,Building fabric,هيكل المبنى,Civil,2022,Low,365,0
+JED-C-FAB-002,JED-C,Building fabric,هيكل المبنى,Civil,2010,Low,365,0
+JED-C-FAB-003,JED-C,Building fabric,هيكل المبنى,Civil,2004,Low,365,0
+JED-C-FAB-004,JED-C,Building fabric,هيكل المبنى,Civil,2003,Low,365,0
+JED-C-FAB-005,JED-C,Building fabric,هيكل المبنى,Civil,2003,Low,365,0
+JED-C-FAB-006,JED-C,Building fabric,هيكل المبنى,Civil,2022,Low,365,0
+JED-C-FAB-007,JED-C,Building fabric,هيكل المبنى,Civil,2018,Low,365,0
+DMM-A-CHL-001,DMM-A,Chiller,مبرد مركزي,HVAC,2012,High,90,450000
+DMM-A-AHU-001,DMM-A,AHU,وحدة مناولة هواء,HVAC,2012,Medium,90,120000
+DMM-A-AHU-002,DMM-A,AHU,وحدة مناولة هواء,HVAC,2019,Medium,90,120000
+DMM-A-SAC-001,DMM-A,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+DMM-A-SAC-002,DMM-A,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-A-SAC-003,DMM-A,Split AC,مكيف سبليت,HVAC,2012,Low,120,6000
+DMM-A-SAC-004,DMM-A,Split AC,مكيف سبليت,HVAC,2012,Low,120,6000
+DMM-A-SAC-005,DMM-A,Split AC,مكيف سبليت,HVAC,2018,Low,120,6000
+DMM-A-SAC-006,DMM-A,Split AC,مكيف سبليت,HVAC,2014,Low,120,6000
+DMM-A-SAC-007,DMM-A,Split AC,مكيف سبليت,HVAC,2012,Low,120,6000
+DMM-A-SAC-008,DMM-A,Split AC,مكيف سبليت,HVAC,2012,Low,120,6000
+DMM-A-SAC-009,DMM-A,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+DMM-A-SAC-010,DMM-A,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+DMM-A-SAC-011,DMM-A,Split AC,مكيف سبليت,HVAC,2012,Low,120,6000
+DMM-A-SAC-012,DMM-A,Split AC,مكيف سبليت,HVAC,2019,Low,120,6000
+DMM-A-SAC-013,DMM-A,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+DMM-A-SAC-014,DMM-A,Split AC,مكيف سبليت,HVAC,2012,Low,120,6000
+DMM-A-SAC-015,DMM-A,Split AC,مكيف سبليت,HVAC,2022,Low,120,6000
+DMM-A-SAC-016,DMM-A,Split AC,مكيف سبليت,HVAC,2018,Low,120,6000
+DMM-A-SAC-017,DMM-A,Split AC,مكيف سبليت,HVAC,2012,Low,120,6000
+DMM-A-SAC-018,DMM-A,Split AC,مكيف سبليت,HVAC,2022,Low,120,6000
+DMM-A-PMP-001,DMM-A,Pump,مضخة,Plumbing,2012,Medium,90,25000
+DMM-A-WHT-001,DMM-A,Water heater,سخان مياه,Plumbing,2012,Low,180,3000
+DMM-A-WHT-002,DMM-A,Water heater,سخان مياه,Plumbing,2021,Low,180,3000
+DMM-A-WHT-003,DMM-A,Water heater,سخان مياه,Plumbing,2014,Low,180,3000
+DMM-A-WHT-004,DMM-A,Water heater,سخان مياه,Plumbing,2021,Low,180,3000
+DMM-A-PLB-001,DMM-A,Plumbing zone,شبكة سباكة,Plumbing,2014,Low,180,0
+DMM-A-PLB-002,DMM-A,Plumbing zone,شبكة سباكة,Plumbing,2012,Low,180,0
+DMM-A-PLB-003,DMM-A,Plumbing zone,شبكة سباكة,Plumbing,2022,Low,180,0
+DMM-A-ELV-001,DMM-A,Elevator,مصعد,Elevators,2012,High,30,380000
+DMM-A-ELV-002,DMM-A,Elevator,مصعد,Elevators,2019,High,30,380000
+DMM-A-ELV-003,DMM-A,Elevator,مصعد,Elevators,2018,High,30,380000
+DMM-A-GEN-001,DMM-A,Generator,مولد احتياطي,Electrical,2012,High,60,300000
+DMM-A-EPN-001,DMM-A,Electrical panel,لوحة كهربائية,Electrical,2012,Medium,180,40000
+DMM-A-EPN-002,DMM-A,Electrical panel,لوحة كهربائية,Electrical,2012,Medium,180,40000
+DMM-A-EPN-003,DMM-A,Electrical panel,لوحة كهربائية,Electrical,2016,Medium,180,40000
+DMM-A-EPN-004,DMM-A,Electrical panel,لوحة كهربائية,Electrical,2022,Medium,180,40000
+DMM-A-EPN-005,DMM-A,Electrical panel,لوحة كهربائية,Electrical,2023,Medium,180,40000
+DMM-A-EPN-006,DMM-A,Electrical panel,لوحة كهربائية,Electrical,2023,Medium,180,40000
+DMM-A-EPN-007,DMM-A,Electrical panel,لوحة كهربائية,Electrical,2012,Medium,180,40000
+DMM-A-LGT-001,DMM-A,Lighting zone,منطقة إنارة,Electrical,2021,Low,365,0
+DMM-A-LGT-002,DMM-A,Lighting zone,منطقة إنارة,Electrical,2012,Low,365,0
+DMM-A-LGT-003,DMM-A,Lighting zone,منطقة إنارة,Electrical,2012,Low,365,0
+DMM-A-LGT-004,DMM-A,Lighting zone,منطقة إنارة,Electrical,2012,Low,365,0
+DMM-A-LGT-005,DMM-A,Lighting zone,منطقة إنارة,Electrical,2016,Low,365,0
+DMM-A-LGT-006,DMM-A,Lighting zone,منطقة إنارة,Electrical,2014,Low,365,0
+DMM-A-LGT-007,DMM-A,Lighting zone,منطقة إنارة,Electrical,2012,Low,365,0
+DMM-A-FAP-001,DMM-A,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2012,High,90,60000
+DMM-A-FAB-001,DMM-A,Building fabric,هيكل المبنى,Civil,2012,Low,365,0
+DMM-A-FAB-002,DMM-A,Building fabric,هيكل المبنى,Civil,2012,Low,365,0
+DMM-A-FAB-003,DMM-A,Building fabric,هيكل المبنى,Civil,2021,Low,365,0
+DMM-A-FAB-004,DMM-A,Building fabric,هيكل المبنى,Civil,2012,Low,365,0
+DMM-A-FAB-005,DMM-A,Building fabric,هيكل المبنى,Civil,2019,Low,365,0
+DMM-B-CHL-001,DMM-B,Chiller,مبرد مركزي,HVAC,2010,High,90,450000
+DMM-B-AHU-001,DMM-B,AHU,وحدة مناولة هواء,HVAC,2014,Medium,90,120000
+DMM-B-AHU-002,DMM-B,AHU,وحدة مناولة هواء,HVAC,2008,Medium,90,120000
+DMM-B-AHU-003,DMM-B,AHU,وحدة مناولة هواء,HVAC,2008,Medium,90,120000
+DMM-B-AHU-004,DMM-B,AHU,وحدة مناولة هواء,HVAC,2008,Medium,90,120000
+DMM-B-AHU-005,DMM-B,AHU,وحدة مناولة هواء,HVAC,2014,Medium,90,120000
+DMM-B-AHU-006,DMM-B,AHU,وحدة مناولة هواء,HVAC,2020,Medium,90,120000
+DMM-B-SAC-001,DMM-B,Split AC,مكيف سبليت,HVAC,2013,Low,120,6000
+DMM-B-SAC-002,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-003,DMM-B,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+DMM-B-SAC-004,DMM-B,Split AC,مكيف سبليت,HVAC,2012,Low,120,6000
+DMM-B-SAC-005,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-006,DMM-B,Split AC,مكيف سبليت,HVAC,2013,Low,120,6000
+DMM-B-SAC-007,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-008,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-009,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-010,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-011,DMM-B,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+DMM-B-SAC-012,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-013,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-014,DMM-B,Split AC,مكيف سبليت,HVAC,2009,Low,120,6000
+DMM-B-SAC-015,DMM-B,Split AC,مكيف سبليت,HVAC,2021,Low,120,6000
+DMM-B-SAC-016,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-017,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-018,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-019,DMM-B,Split AC,مكيف سبليت,HVAC,2019,Low,120,6000
+DMM-B-SAC-020,DMM-B,Split AC,مكيف سبليت,HVAC,2011,Low,120,6000
+DMM-B-SAC-021,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-022,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-023,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-SAC-024,DMM-B,Split AC,مكيف سبليت,HVAC,2008,Low,120,6000
+DMM-B-PMP-001,DMM-B,Pump,مضخة,Plumbing,2008,Medium,90,25000
+DMM-B-WHT-001,DMM-B,Water heater,سخان مياه,Plumbing,2008,Low,180,3000
+DMM-B-WHT-002,DMM-B,Water heater,سخان مياه,Plumbing,2008,Low,180,3000
+DMM-B-WHT-003,DMM-B,Water heater,سخان مياه,Plumbing,2010,Low,180,3000
+DMM-B-WHT-004,DMM-B,Water heater,سخان مياه,Plumbing,2022,Low,180,3000
+DMM-B-PLB-001,DMM-B,Plumbing zone,شبكة سباكة,Plumbing,2016,Low,180,0
+DMM-B-PLB-002,DMM-B,Plumbing zone,شبكة سباكة,Plumbing,2008,Low,180,0
+DMM-B-PLB-003,DMM-B,Plumbing zone,شبكة سباكة,Plumbing,2008,Low,180,0
+DMM-B-PLB-004,DMM-B,Plumbing zone,شبكة سباكة,Plumbing,2012,Low,180,0
+DMM-B-PLB-005,DMM-B,Plumbing zone,شبكة سباكة,Plumbing,2009,Low,180,0
+DMM-B-PLB-006,DMM-B,Plumbing zone,شبكة سباكة,Plumbing,2008,Low,180,0
+DMM-B-PLB-007,DMM-B,Plumbing zone,شبكة سباكة,Plumbing,2020,Low,180,0
+DMM-B-PLB-008,DMM-B,Plumbing zone,شبكة سباكة,Plumbing,2008,Low,180,0
+DMM-B-PLB-009,DMM-B,Plumbing zone,شبكة سباكة,Plumbing,2015,Low,180,0
+DMM-B-ELV-001,DMM-B,Elevator,مصعد,Elevators,2008,High,30,380000
+DMM-B-GEN-001,DMM-B,Generator,مولد احتياطي,Electrical,2017,High,60,300000
+DMM-B-EPN-001,DMM-B,Electrical panel,لوحة كهربائية,Electrical,2008,Medium,180,40000
+DMM-B-EPN-002,DMM-B,Electrical panel,لوحة كهربائية,Electrical,2008,Medium,180,40000
+DMM-B-EPN-003,DMM-B,Electrical panel,لوحة كهربائية,Electrical,2017,Medium,180,40000
+DMM-B-EPN-004,DMM-B,Electrical panel,لوحة كهربائية,Electrical,2008,Medium,180,40000
+DMM-B-EPN-005,DMM-B,Electrical panel,لوحة كهربائية,Electrical,2008,Medium,180,40000
+DMM-B-LGT-001,DMM-B,Lighting zone,منطقة إنارة,Electrical,2008,Low,365,0
+DMM-B-LGT-002,DMM-B,Lighting zone,منطقة إنارة,Electrical,2013,Low,365,0
+DMM-B-LGT-003,DMM-B,Lighting zone,منطقة إنارة,Electrical,2014,Low,365,0
+DMM-B-LGT-004,DMM-B,Lighting zone,منطقة إنارة,Electrical,2011,Low,365,0
+DMM-B-LGT-005,DMM-B,Lighting zone,منطقة إنارة,Electrical,2008,Low,365,0
+DMM-B-LGT-006,DMM-B,Lighting zone,منطقة إنارة,Electrical,2008,Low,365,0
+DMM-B-FAP-001,DMM-B,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2011,High,90,60000
+DMM-B-FAB-001,DMM-B,Building fabric,هيكل المبنى,Civil,2021,Low,365,0
+DMM-B-FAB-002,DMM-B,Building fabric,هيكل المبنى,Civil,2022,Low,365,0
+DMM-B-FAB-003,DMM-B,Building fabric,هيكل المبنى,Civil,2008,Low,365,0
+DMM-B-FAB-004,DMM-B,Building fabric,هيكل المبنى,Civil,2016,Low,365,0
+DMM-B-FAB-005,DMM-B,Building fabric,هيكل المبنى,Civil,2008,Low,365,0
+DMM-B-FAB-006,DMM-B,Building fabric,هيكل المبنى,Civil,2020,Low,365,0
+DMM-B-FAB-007,DMM-B,Building fabric,هيكل المبنى,Civil,2008,Low,365,0
+DMM-C-AHU-001,DMM-C,AHU,وحدة مناولة هواء,HVAC,2022,Medium,90,120000
+DMM-C-SAC-001,DMM-C,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-C-SAC-002,DMM-C,Split AC,مكيف سبليت,HVAC,2022,Low,120,6000
+DMM-C-SAC-003,DMM-C,Split AC,مكيف سبليت,HVAC,2021,Low,120,6000
+DMM-C-SAC-004,DMM-C,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-C-SAC-005,DMM-C,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-C-SAC-006,DMM-C,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-C-SAC-007,DMM-C,Split AC,مكيف سبليت,HVAC,2020,Low,120,6000
+DMM-C-SAC-008,DMM-C,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-C-SAC-009,DMM-C,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-C-SAC-010,DMM-C,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-C-SAC-011,DMM-C,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-C-SAC-012,DMM-C,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-C-SAC-013,DMM-C,Split AC,مكيف سبليت,HVAC,2017,Low,120,6000
+DMM-C-PMP-001,DMM-C,Pump,مضخة,Plumbing,2020,Medium,90,25000
+DMM-C-PMP-002,DMM-C,Pump,مضخة,Plumbing,2022,Medium,90,25000
+DMM-C-WHT-001,DMM-C,Water heater,سخان مياه,Plumbing,2017,Low,180,3000
+DMM-C-PLB-001,DMM-C,Plumbing zone,شبكة سباكة,Plumbing,2017,Low,180,0
+DMM-C-PLB-002,DMM-C,Plumbing zone,شبكة سباكة,Plumbing,2023,Low,180,0
+DMM-C-ELV-001,DMM-C,Elevator,مصعد,Elevators,2021,High,30,380000
+DMM-C-GEN-001,DMM-C,Generator,مولد احتياطي,Electrical,2017,High,60,300000
+DMM-C-EPN-001,DMM-C,Electrical panel,لوحة كهربائية,Electrical,2017,Medium,180,40000
+DMM-C-EPN-002,DMM-C,Electrical panel,لوحة كهربائية,Electrical,2021,Medium,180,40000
+DMM-C-EPN-003,DMM-C,Electrical panel,لوحة كهربائية,Electrical,2017,Medium,180,40000
+DMM-C-EPN-004,DMM-C,Electrical panel,لوحة كهربائية,Electrical,2018,Medium,180,40000
+DMM-C-LGT-001,DMM-C,Lighting zone,منطقة إنارة,Electrical,2020,Low,365,0
+DMM-C-LGT-002,DMM-C,Lighting zone,منطقة إنارة,Electrical,2020,Low,365,0
+DMM-C-LGT-003,DMM-C,Lighting zone,منطقة إنارة,Electrical,2020,Low,365,0
+DMM-C-LGT-004,DMM-C,Lighting zone,منطقة إنارة,Electrical,2017,Low,365,0
+DMM-C-LGT-005,DMM-C,Lighting zone,منطقة إنارة,Electrical,2017,Low,365,0
+DMM-C-LGT-006,DMM-C,Lighting zone,منطقة إنارة,Electrical,2017,Low,365,0
+DMM-C-FAP-001,DMM-C,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2017,High,90,60000
+DMM-C-FAP-002,DMM-C,Fire alarm panel,لوحة إنذار حريق,Fire & Safety,2017,High,90,60000
+DMM-C-FAB-001,DMM-C,Building fabric,هيكل المبنى,Civil,2023,Low,365,0
+DMM-C-FAB-002,DMM-C,Building fabric,هيكل المبنى,Civil,2017,Low,365,0
+DMM-C-FAB-003,DMM-C,Building fabric,هيكل المبنى,Civil,2017,Low,365,0

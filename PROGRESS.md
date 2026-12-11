@@ -1,0 +1,76 @@
+# Progress log: five-project portfolio
+
+Last updated: 2026-12-11. A copy of this file is placed in every project repository.
+
+## Blockers needing the owner
+
+| Blocker | Status | What is needed |
+|---|---|---|
+| Creating repositories on GitHub | Refused: `403 Resource not accessible by integration`; the session can only create **private** repos | Grant the Claude GitHub App **Administration: Read and write** (claude.ai/connect-github) and start a new session, **or** create the five empty repos manually |
+| Public visibility | The session cannot create public repos | Switch each repo to Public in Settings → Danger Zone |
+| Live demos | Need the owner's Streamlit Community Cloud login | Deploy each `app/streamlit_app.py` from share.streamlit.io (free) |
+| Power BI `.pbix` | Power BI Desktop is not available (Windows only) | Rebuild from each `dashboards/powerbi/` kit |
+
+## Status
+
+| # | Project | Status | Tests | Pushed |
+|---|---|---|---|---|
+| 1 | CreditIQ-Risk-Analytics | Complete, tested locally | 36 passed | No (blocked) |
+| 2 | GameScope-Analytics | Complete, tested locally | 22 passed | No (blocked) |
+| 3 | ArabicDoc-AI | Complete, tested locally | 33 passed | No (blocked) |
+| 4 | Saudi-Job-Insights | Complete, tested locally | 15 passed | No (blocked) |
+| 5 | Smart-Maintenance-AI | Complete, tested locally | 16 passed | No (blocked) |
+
+## Project 2: GameScope checklist
+
+- [x] Data: 124,146 Steam games (HF, MIT) → 122,940 cleaned; data dictionary, quality table
+- [x] SQL star schema with bridge tables, 10 named queries, integrity checks
+- [x] Statistics: Kruskal-Wallis, Mann-Whitney, Spearman, chi-square, Wilson CIs
+- [x] Segmentation: K-Means k=5 (silhouette 0.22); genre-PCA variant tested and rejected (0.11); PCA projection
+- [x] Success model: temporal split 2014–21 / 2022 / 2023; 5 models; leakage-check strict model
+- [x] Streamlit app (dark theme, AR/EN, 6 views), screenshots, mobile check
+- [x] Notebook with error analysis; README EN/AR; Arabic guide + interview Q&A; career content
+- [x] Discount analysis: not possible (no price history in the data); documented
+- [ ] Push / deploy (blocked)
+
+## Project 3: ArabicDoc-AI checklist
+
+- [x] Ingestion: PDF (per page), DOCX (+tables), TXT (UTF-8/16, CP1256); magic-byte, size and page limits
+- [x] OCR: Tesseract ara+eng for scans and for damaged Arabic text layers; script-adaptive language
+- [x] Arabic normalisation, sentence splitting, page-bounded chunking with overlap
+- [x] E5 embeddings + FAISS + BM25, weighted RRF tuned on ARCD train; delete and persistence
+- [x] Extractive answers with file/page citations; calibrated abstention; optional local LLM with grounding check
+- [x] Summary (centrality + MMR), keywords, topic classifier (SANAD, macro-F1 0.923)
+- [x] Prompt-injection isolation (measured on held-out attacks), PII redaction, optional API key
+- [x] Evaluation on ARCD / SQuAD / SANAD with bootstrap CIs → reports/evaluation.md
+- [x] FastAPI (/docs), bilingual Streamlit app, screenshots; README EN/AR, guide, career content, CI
+- [ ] Push / deploy (blocked)
+
+## Project 4: Saudi-Job-Insights checklist
+
+- [x] Sources: 22 GASTAT register workbooks + latest LFS (public pages, manifest with SHA-256); HF postings sample (CC BY 4.0, pinned)
+- [x] Parsing by table title; reconciliation checks (all pass); 2 source errors repaired and logged
+- [x] SQLite star schema, 5 views, 13 named queries; Power BI CSV exports
+- [x] KPIs, trend tests (Mann-Kendall/Theil-Sen), Spearman + bootstrap, Wilson/Cohen's h/Cramér's V
+- [x] Forecast: 5 models, rolling-origin backtest (drift MAPE 1.71%), empirical intervals
+- [x] NLP: 51 skills, 17 role families (EN/AR); blind test accuracy 0.71 (baseline 0.15)
+- [x] Salary: no salary field in source, documented; LFS wages used instead
+- [x] Streamlit app (7 pages, AR/EN, mobile checked), Power BI kit (DAX, M, model), refresh script + monthly workflow
+- [x] Tests, CI, README EN/AR, guide, career content, data dictionary
+- [ ] Push / deploy (blocked)
+
+## Project 5: Smart-Maintenance-AI checklist
+
+- [x] Documented synthetic simulator (10 buildings, 592 assets, 33 technicians, 8,470 work orders) with a ground-truth file
+- [x] AI4I 2020 (UCI, CC BY 4.0) with checksum
+- [x] 11 quality checks; SQLite star schema; 4 views (LAG/ROW_NUMBER/RANK); 12 named SQL queries
+- [x] KPIs: SLA, MTTR, MTBF, FTF, repeat, cost, parts; daily/weekly/monthly reports and a CLI
+- [x] Bilingual ticket classifier (0.914 vs 0.823 rules), risk model (PR-AUC 0.46 vs 0.386), AI4I (PR-AUC 0.881)
+- [x] Streamlit app (7 pages, AR/EN), 9 screenshots
+- [x] Power BI kit (not a PBIX), CI, pinned deps, .env.example
+- [x] README EN/AR, data README, GUIDE_AR, CAREER_CONTENT
+- [ ] Push to GitHub / public / Streamlit Cloud / PBIX (blocked: needs the owner)
+
+## Resume point
+
+All five projects are built and tested locally and delivered as zips. Remaining work needs the owner: GitHub repo creation (Administration: Read and write for the Claude GitHub App, or create the empty repos), public visibility, Streamlit Cloud deploys and building the PBIX files from the kits. When the repos exist: `git remote add origin https://github.com/AAhmed339/<repo>.git && git push -u origin main` in each project folder.

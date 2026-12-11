@@ -1,0 +1,109 @@
+{
+  "seed": 42,
+  "start": "2024-12-01",
+  "days": 730,
+  "hazard": {
+    "age_effect_per_10y": 0.6,
+    "overdue_pm_effect_per_90d": 1.5,
+    "summer_hvac_multiplier": 1.9
+  },
+  "repeat_if_not_fixed": 0.85,
+  "asset_classes": {
+    "Chiller": {
+      "annual_rate": 1.0,
+      "pm_days": 90,
+      "specialty": "HVAC"
+    },
+    "AHU": {
+      "annual_rate": 0.9,
+      "pm_days": 90,
+      "specialty": "HVAC"
+    },
+    "Split AC": {
+      "annual_rate": 0.7,
+      "pm_days": 120,
+      "specialty": "HVAC"
+    },
+    "Pump": {
+      "annual_rate": 0.8,
+      "pm_days": 90,
+      "specialty": "Plumbing"
+    },
+    "Water heater": {
+      "annual_rate": 0.6,
+      "pm_days": 180,
+      "specialty": "Plumbing"
+    },
+    "Plumbing zone": {
+      "annual_rate": 1.0,
+      "pm_days": 180,
+      "specialty": "Plumbing"
+    },
+    "Elevator": {
+      "annual_rate": 1.3,
+      "pm_days": 30,
+      "specialty": "Elevators"
+    },
+    "Generator": {
+      "annual_rate": 0.6,
+      "pm_days": 60,
+      "specialty": "Electrical"
+    },
+    "Electrical panel": {
+      "annual_rate": 0.6,
+      "pm_days": 180,
+      "specialty": "Electrical"
+    },
+    "Lighting zone": {
+      "annual_rate": 1.0,
+      "pm_days": 365,
+      "specialty": "Electrical"
+    },
+    "Fire alarm panel": {
+      "annual_rate": 0.9,
+      "pm_days": 90,
+      "specialty": "Fire & Safety"
+    },
+    "Building fabric": {
+      "annual_rate": 0.9,
+      "pm_days": 365,
+      "specialty": "Civil"
+    }
+  },
+  "technician_skill": {
+    "T001": 1.124,
+    "T002": 1.181,
+    "T003": 0.778,
+    "T004": 1.051,
+    "T005": 0.982,
+    "T006": 1.07,
+    "T007": 1.487,
+    "T008": 1.06,
+    "T009": 0.966,
+    "T010": 0.765,
+    "T011": 1.089,
+    "T012": 1.057,
+    "T013": 1.002,
+    "T014": 0.766,
+    "T015": 1.308,
+    "T016": 0.93,
+    "T017": 1.044,
+    "T018": 1.142,
+    "T019": 1.297,
+    "T020": 1.049,
+    "T021": 1.217,
+    "T022": 1.119,
+    "T023": 1.244,
+    "T024": 1.184,
+    "T025": 0.839,
+    "T026": 1.135,
+    "T027": 0.987,
+    "T028": 1.441,
+    "T029": 0.6,
+    "T030": 0.995,
+    "T031": 0.974,
+    "T032": 0.737,
+    "T033": 0.923
+  },
+  "note": "Generated data. Values describe the simulation only."
+}

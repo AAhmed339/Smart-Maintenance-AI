@@ -1,0 +1,34 @@
+technician_id,name,campus,specialty,specialty_ar,experience_years,level,hourly_cost_sar
+T001,Yousef T001,RUH,HVAC,تكييف وتبريد,12,Senior,95
+T002,Fahad T002,RUH,HVAC,تكييف وتبريد,18,Senior,95
+T003,Khalid T003,RUH,HVAC,تكييف وتبريد,11,Senior,95
+T004,Mohammed T004,RUH,HVAC,تكييف وتبريد,4,Mid,70
+T005,Yousef T005,RUH,Electrical,كهرباء,4,Mid,70
+T006,Bader T006,RUH,Electrical,كهرباء,8,Mid,70
+T007,Nasser T007,RUH,Electrical,كهرباء,12,Senior,95
+T008,Nasser T008,RUH,Plumbing,سباكة,17,Senior,95
+T009,Yousef T009,RUH,Plumbing,سباكة,3,Junior,50
+T010,Hassan T010,RUH,Plumbing,سباكة,4,Mid,70
+T011,Bader T011,RUH,Elevators,مصاعد,10,Senior,95
+T012,Faisal T012,RUH,Fire & Safety,إطفاء وسلامة,4,Mid,70
+T013,Sami T013,RUH,Civil,أعمال مدنية,10,Senior,95
+T014,Bader T014,JED,HVAC,تكييف وتبريد,6,Mid,70
+T015,Mohammed T015,JED,HVAC,تكييف وتبريد,18,Senior,95
+T016,Turki T016,JED,HVAC,تكييف وتبريد,1,Junior,50
+T017,Hassan T017,JED,Electrical,كهرباء,14,Senior,95
+T018,Hassan T018,JED,Electrical,كهرباء,17,Senior,95
+T019,Yousef T019,JED,Plumbing,سباكة,16,Senior,95
+T020,Bader T020,JED,Plumbing,سباكة,4,Mid,70
+T021,Khalid T021,JED,Elevators,مصاعد,16,Senior,95
+T022,Bader T022,JED,Fire & Safety,إطفاء وسلامة,4,Mid,70
+T023,Sami T023,JED,Civil,أعمال مدنية,13,Senior,95
+T024,Turki T024,DMM,HVAC,تكييف وتبريد,11,Senior,95
+T025,Turki T025,DMM,HVAC,تكييف وتبريد,12,Senior,95
+T026,Mohammed T026,DMM,HVAC,تكييف وتبريد,12,Senior,95
+T027,Hassan T027,DMM,Electrical,كهرباء,6,Mid,70
+T028,Sami T028,DMM,Electrical,كهرباء,19,Senior,95
+T029,Faisal T029,DMM,Plumbing,سباكة,9,Mid,70
+T030,Yousef T030,DMM,Plumbing,سباكة,9,Mid,70
+T031,Saeed T031,DMM,Elevators,مصاعد,6,Mid,70
+T032,Mohammed T032,DMM,Fire & Safety,إطفاء وسلامة,3,Junior,50
+T033,Majed T033,DMM,Civil,أعمال مدنية,11,Senior,95

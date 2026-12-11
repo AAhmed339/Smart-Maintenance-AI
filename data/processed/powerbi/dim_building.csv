@@ -1,0 +1,11 @@
+﻿building_id,campus,city,city_ar,name_en,name_ar,building_type,building_type_ar,floors,area_m2,year_built
+RUH-A,RUH,Riyadh,الرياض,Building RUH-A,مبنى RUH-A,Office,مكاتب,12,24000,2009
+RUH-B,RUH,Riyadh,الرياض,Building RUH-B,مبنى RUH-B,Office,مكاتب,8,15000,2016
+RUH-C,RUH,Riyadh,الرياض,Building RUH-C,مبنى RUH-C,Data center,مركز بيانات,3,6000,2019
+RUH-D,RUH,Riyadh,الرياض,Building RUH-D,مبنى RUH-D,Warehouse,مستودع,2,18000,2006
+JED-A,JED,Jeddah,جدة,Building JED-A,مبنى JED-A,Office,مكاتب,10,19000,2011
+JED-B,JED,Jeddah,جدة,Building JED-B,مبنى JED-B,Clinic,عيادة,4,7000,2014
+JED-C,JED,Jeddah,جدة,Building JED-C,مبنى JED-C,Residential,سكني,6,12000,2003
+DMM-A,DMM,Dammam,الدمام,Building DMM-A,مبنى DMM-A,Office,مكاتب,7,13000,2012
+DMM-B,DMM,Dammam,الدمام,Building DMM-B,مبنى DMM-B,Warehouse,مستودع,2,16000,2008
+DMM-C,DMM,Dammam,الدمام,Building DMM-C,مبنى DMM-C,Residential,سكني,5,9000,2017

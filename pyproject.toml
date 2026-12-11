@@ -1,0 +1,16 @@
+[project]
+name = "smartmaint"
+version = "1.0.0"
+description = "Facility O&M analytics, ticket triage and failure prediction"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 150
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E702", "E501", "B905", "B008", "B023"]  # long bilingual strings and template tables are kept on one line
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,53 @@
+// Smart-Maintenance-AI — DAX measures (Power BI build kit, not a PBIX).
+// Tables: fact_work_order, fact_parts_usage, dim_building, dim_asset, dim_technician, dim_fault, dim_part, dim_date, asset_risk_latest.
+// Relationships: fact_work_order[created_date] -> dim_date[date]; [building_id] -> dim_building; [asset_id] -> dim_asset;
+//                [technician_id] -> dim_technician; [fault_code] -> dim_fault; fact_parts_usage[work_order_id] -> fact_work_order; [part_id] -> dim_part.
+
+Work Orders = COUNTROWS ( fact_work_order )
+Corrective WOs = CALCULATE ( [Work Orders], fact_work_order[wo_type] = "Corrective" )
+Preventive WOs = CALCULATE ( [Work Orders], fact_work_order[wo_type] = "Preventive" )
+PM Share % = DIVIDE ( [Preventive WOs], [Work Orders] )
+
+Open WOs = CALCULATE ( [Work Orders], ISBLANK ( fact_work_order[completed_at] ) )  // not yet completed (Open / In progress)
+Closed WOs = CALCULATE ( [Work Orders], fact_work_order[status] = "Closed" )
+Overdue WOs =
+VAR AsOf = MAX ( fact_work_order[created_at] )
+RETURN
+    COUNTROWS (
+        FILTER (
+            fact_work_order,
+            ISBLANK ( fact_work_order[completed_at] )
+                && ( AsOf - fact_work_order[created_at] ) * 24 > fact_work_order[sla_resolution_h]
+        )
+    )
+
+// Mean time to repair: hands-on repair hours of closed corrective work
+MTTR (h) = CALCULATE ( AVERAGE ( fact_work_order[repair_h] ), fact_work_order[wo_type] = "Corrective", NOT ISBLANK ( fact_work_order[repair_h] ) )
+Mean Resolution (h) = AVERAGE ( fact_work_order[resolution_h] )
+Median Response (h) = MEDIAN ( fact_work_order[response_h] )
+
+// Mean time between failures = asset-days in the period / corrective failures
+MTBF (days) =
+VAR Days = DATEDIFF ( MIN ( dim_date[date] ), MAX ( dim_date[date] ), DAY ) + 1
+VAR Assets = DISTINCTCOUNT ( dim_asset[asset_id] )
+RETURN DIVIDE ( Days * Assets, [Corrective WOs] )
+
+SLA Response % = DIVIDE ( CALCULATE ( [Work Orders], fact_work_order[sla_response_met] = 1 ), CALCULATE ( [Work Orders], NOT ISBLANK ( fact_work_order[sla_response_met] ) ) )
+SLA Resolution % = DIVIDE ( CALCULATE ( [Work Orders], fact_work_order[sla_resolution_met] = 1 ), CALCULATE ( [Work Orders], NOT ISBLANK ( fact_work_order[sla_resolution_met] ) ) )
+
+First Time Fix % = CALCULATE ( DIVIDE ( SUM ( fact_work_order[first_time_fix] ), COUNTROWS ( FILTER ( fact_work_order, NOT ISBLANK ( fact_work_order[completed_at] ) ) ) ), fact_work_order[wo_type] = "Corrective" )
+Repeat % = CALCULATE ( DIVIDE ( SUM ( fact_work_order[is_repeat] ), [Work Orders] ), fact_work_order[wo_type] = "Corrective" )
+Parts Wait % = DIVIDE ( SUM ( fact_work_order[waited_for_parts] ), [Work Orders] )
+
+Labour Cost (SAR) = SUM ( fact_work_order[labour_cost_sar] )
+Parts Cost (SAR) = SUMX ( fact_parts_usage, fact_parts_usage[quantity] * fact_parts_usage[unit_cost_sar] )
+Total Cost (SAR) = SUM ( fact_work_order[total_cost_sar] )
+Cost per m2 (SAR) = DIVIDE ( [Total Cost (SAR)], SUM ( dim_building[area_m2] ) )
+Stock-out Lines % = DIVIDE ( SUM ( fact_parts_usage[stock_out] ), COUNTROWS ( fact_parts_usage ) )
+
+WOs Prev Month = CALCULATE ( [Work Orders], DATEADD ( dim_date[date], -1, MONTH ) )
+WOs MoM % = DIVIDE ( [Work Orders] - [WOs Prev Month], [WOs Prev Month] )
+
+Technician Rank (SLA) = RANKX ( ALL ( dim_technician[technician_id] ), [SLA Resolution %], , DESC, DENSE )
+Avg Asset Risk = AVERAGE ( asset_risk_latest[risk] )
+High-Risk Assets = CALCULATE ( DISTINCTCOUNT ( asset_risk_latest[asset_id] ), asset_risk_latest[risk] >= 0.5 )

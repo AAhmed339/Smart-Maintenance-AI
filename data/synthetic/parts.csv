@@ -1,0 +1,22 @@
+part_id,part_name,unit_cost_sar
+P-FLT,Air filter,80
+P-RFG,Refrigerant R410A (kg),120
+P-CMP,Compressor,4800
+P-FAN,Fan motor,950
+P-THS,Thermostat,260
+P-CAP,Capacitor,90
+P-VLV,Valve,340
+P-PIP,Pipe fittings set,150
+P-SEL,Pump seal kit,620
+P-HTR,Heating element,280
+P-DRM,Elevator door roller,700
+P-ECB,Elevator control board,6200
+P-BAT,Starter battery,900
+P-BRK,Circuit breaker,420
+P-SKT,Socket / switch,35
+P-LED,LED fitting,160
+P-DET,Smoke detector,210
+P-FPM,Fire panel module,2400
+P-LCK,Door lock set,240
+P-TIL,Ceiling tiles (box),180
+P-PNT,Paint (20 L),260

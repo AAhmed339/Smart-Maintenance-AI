@@ -1,0 +1,990 @@
+{
+  "data_quality": {
+    "checks": {
+      "unique_work_order_id": true,
+      "assets_exist": true,
+      "technicians_exist": true,
+      "technician_specialty_matches_asset": true,
+      "response_after_creation": true,
+      "completion_after_response": true,
+      "closed_implies_completed": true,
+      "repeat_points_to_earlier_wo": true,
+      "non_negative_costs": true,
+      "repeat_same_asset_and_later": true,
+      "sqlite_foreign_keys": true
+    },
+    "all_passed": true,
+    "missing_share": {
+      "description": 0.0,
+      "technician_id": 0.0,
+      "priority": 0.0
+    },
+    "rows": {
+      "buildings": 10,
+      "assets": 592,
+      "technicians": 33,
+      "parts": 21,
+      "faults": 25,
+      "work_orders": 8470,
+      "parts_usage": 3018
+    }
+  },
+  "kpis": {
+    "work_orders": 8470,
+    "corrective": 5528,
+    "preventive": 2942,
+    "open": 67,
+    "overdue": 54,
+    "closed": 8399,
+    "mttr_h": 6.61,
+    "mean_resolution_h": 24.41,
+    "median_response_h": 9.38,
+    "mtbf_days": 78.1,
+    "sla_response_pct": 72.1,
+    "sla_resolution_pct": 88.4,
+    "pm_on_time_pct": 77.5,
+    "pm_share_pct": 34.7,
+    "first_time_fix_pct": 81.9,
+    "repeat_pct": 15.0,
+    "total_cost_sar": 3010577,
+    "corrective_cost_sar": 2425131,
+    "parts_wait_pct": 2.5
+  },
+  "reports": {
+    "daily": {
+      "start": "2026-11-30",
+      "end_exclusive": "2026-12-01",
+      "kpis": {
+        "work_orders": 10,
+        "corrective": 6,
+        "preventive": 4,
+        "open": 3,
+        "overdue": 0,
+        "closed": 4,
+        "mttr_h": 2.2,
+        "mean_resolution_h": 5.28,
+        "median_response_h": 3.23,
+        "mtbf_days": 1.7,
+        "sla_response_pct": 100.0,
+        "sla_resolution_pct": 100.0,
+        "pm_on_time_pct": 100.0,
+        "pm_share_pct": 40.0,
+        "first_time_fix_pct": 100.0,
+        "repeat_pct": 0.0,
+        "total_cost_sar": 1944,
+        "corrective_cost_sar": 986,
+        "parts_wait_pct": 16.7
+      }
+    },
+    "weekly": {
+      "start": "2026-11-24",
+      "end_exclusive": "2026-12-01",
+      "kpis": {
+        "work_orders": 95,
+        "corrective": 66,
+        "preventive": 29,
+        "open": 14,
+        "overdue": 1,
+        "closed": 77,
+        "mttr_h": 2.59,
+        "mean_resolution_h": 16.47,
+        "median_response_h": 6.39,
+        "mtbf_days": 9.1,
+        "sla_response_pct": 81.7,
+        "sla_resolution_pct": 93.8,
+        "pm_on_time_pct": 100.0,
+        "pm_share_pct": 30.5,
+        "first_time_fix_pct": 76.3,
+        "repeat_pct": 19.7,
+        "total_cost_sar": 29160,
+        "corrective_cost_sar": 24147,
+        "parts_wait_pct": 3.0
+      }
+    },
+    "monthly": {
+      "start": "2026-11-01",
+      "end_exclusive": "2026-12-01",
+      "kpis": {
+        "work_orders": 384,
+        "corrective": 257,
+        "preventive": 127,
+        "open": 33,
+        "overdue": 20,
+        "closed": 347,
+        "mttr_h": 3.82,
+        "mean_resolution_h": 22.03,
+        "median_response_h": 11.0,
+        "mtbf_days": 31.4,
+        "sla_response_pct": 75.3,
+        "sla_resolution_pct": 95.4,
+        "pm_on_time_pct": 97.0,
+        "pm_share_pct": 33.1,
+        "first_time_fix_pct": 80.0,
+        "repeat_pct": 16.3,
+        "total_cost_sar": 135600,
+        "corrective_cost_sar": 114047,
+        "parts_wait_pct": 1.6
+      }
+    }
+  },
+  "technician_case_mix": [
+    {
+      "technician_id": "T001",
+      "jobs": 314,
+      "observed_h": 1.983,
+      "expected_h": 2.158,
+      "ftf": 0.841,
+      "sla": 0.933,
+      "case_mix_ratio": 0.91
+    },
+    {
+      "technician_id": "T002",
+      "jobs": 281,
+      "observed_h": 1.917,
+      "expected_h": 2.158,
+      "ftf": 0.822,
+      "sla": 0.936,
+      "case_mix_ratio": 0.86
+    },
+    {
+      "technician_id": "T003",
+      "jobs": 307,
+      "observed_h": 3.1,
+      "expected_h": 2.158,
+      "ftf": 0.723,
+      "sla": 0.915,
+      "case_mix_ratio": 1.26
+    },
+    {
+      "technician_id": "T004",
+      "jobs": 298,
+      "observed_h": 1.983,
+      "expected_h": 2.158,
+      "ftf": 0.782,
+      "sla": 0.933,
+      "case_mix_ratio": 0.92
+    },
+    {
+      "technician_id": "T005",
+      "jobs": 204,
+      "observed_h": 1.033,
+      "expected_h": 0.733,
+      "ftf": 0.819,
+      "sla": 0.926,
+      "case_mix_ratio": 1.14
+    },
+    {
+      "technician_id": "T006",
+      "jobs": 197,
+      "observed_h": 0.95,
+      "expected_h": 0.75,
+      "ftf": 0.797,
+      "sla": 0.959,
+      "case_mix_ratio": 1.05
+    },
+    {
+      "technician_id": "T007",
+      "jobs": 203,
+      "observed_h": 0.633,
+      "expected_h": 0.733,
+      "ftf": 0.951,
+      "sla": 0.98,
+      "case_mix_ratio": 0.71
+    },
+    {
+      "technician_id": "T008",
+      "jobs": 170,
+      "observed_h": 1.908,
+      "expected_h": 2.3,
+      "ftf": 0.812,
+      "sla": 0.959,
+      "case_mix_ratio": 0.89
+    },
+    {
+      "technician_id": "T009",
+      "jobs": 161,
+      "observed_h": 2.217,
+      "expected_h": 2.3,
+      "ftf": 0.863,
+      "sla": 0.981,
+      "case_mix_ratio": 1.01
+    },
+    {
+      "technician_id": "T010",
+      "jobs": 176,
+      "observed_h": 2.842,
+      "expected_h": 2.3,
+      "ftf": 0.744,
+      "sla": 0.915,
+      "case_mix_ratio": 1.32
+    },
+    {
+      "technician_id": "T011",
+      "jobs": 114,
+      "observed_h": 2.317,
+      "expected_h": 2.0,
+      "ftf": 0.807,
+      "sla": 0.842,
+      "case_mix_ratio": 1.0
+    },
+    {
+      "technician_id": "T012",
+      "jobs": 68,
+      "observed_h": 1.2,
+      "expected_h": 1.517,
+      "ftf": 0.809,
+      "sla": 0.941,
+      "case_mix_ratio": 0.99
+    },
+    {
+      "technician_id": "T013",
+      "jobs": 222,
+      "observed_h": 1.633,
+      "expected_h": 1.983,
+      "ftf": 0.802,
+      "sla": 0.919,
+      "case_mix_ratio": 1.0
+    },
+    {
+      "technician_id": "T014",
+      "jobs": 222,
+      "observed_h": 2.85,
+      "expected_h": 2.158,
+      "ftf": 0.797,
+      "sla": 0.923,
+      "case_mix_ratio": 1.33
+    },
+    {
+      "technician_id": "T015",
+      "jobs": 203,
+      "observed_h": 1.533,
+      "expected_h": 1.983,
+      "ftf": 0.901,
+      "sla": 0.97,
+      "case_mix_ratio": 0.77
+    },
+    {
+      "technician_id": "T016",
+      "jobs": 210,
+      "observed_h": 2.475,
+      "expected_h": 2.158,
+      "ftf": 0.824,
+      "sla": 0.905,
+      "case_mix_ratio": 1.13
+    },
+    {
+      "technician_id": "T017",
+      "jobs": 157,
+      "observed_h": 0.9,
+      "expected_h": 0.733,
+      "ftf": 0.752,
+      "sla": 0.949,
+      "case_mix_ratio": 1.14
+    },
+    {
+      "technician_id": "T018",
+      "jobs": 139,
+      "observed_h": 0.817,
+      "expected_h": 0.733,
+      "ftf": 0.842,
+      "sla": 0.95,
+      "case_mix_ratio": 0.96
+    },
+    {
+      "technician_id": "T019",
+      "jobs": 152,
+      "observed_h": 1.467,
+      "expected_h": 2.3,
+      "ftf": 0.914,
+      "sla": 0.961,
+      "case_mix_ratio": 0.7
+    },
+    {
+      "technician_id": "T020",
+      "jobs": 144,
+      "observed_h": 2.0,
+      "expected_h": 2.3,
+      "ftf": 0.764,
+      "sla": 0.972,
+      "case_mix_ratio": 0.91
+    },
+    {
+      "technician_id": "T021",
+      "jobs": 65,
+      "observed_h": 1.867,
+      "expected_h": 2.0,
+      "ftf": 0.862,
+      "sla": 0.877,
+      "case_mix_ratio": 0.86
+    },
+    {
+      "technician_id": "T022",
+      "jobs": 38,
+      "observed_h": 1.083,
+      "expected_h": 1.517,
+      "ftf": 0.842,
+      "sla": 0.947,
+      "case_mix_ratio": 1.01
+    },
+    {
+      "technician_id": "T023",
+      "jobs": 84,
+      "observed_h": 1.217,
+      "expected_h": 1.483,
+      "ftf": 0.857,
+      "sla": 0.988,
+      "case_mix_ratio": 0.85
+    },
+    {
+      "technician_id": "T024",
+      "jobs": 238,
+      "observed_h": 1.567,
+      "expected_h": 2.071,
+      "ftf": 0.853,
+      "sla": 0.971,
+      "case_mix_ratio": 0.77
+    },
+    {
+      "technician_id": "T025",
+      "jobs": 238,
+      "observed_h": 2.642,
+      "expected_h": 2.158,
+      "ftf": 0.756,
+      "sla": 0.924,
+      "case_mix_ratio": 1.18
+    },
+    {
+      "technician_id": "T026",
+      "jobs": 232,
+      "observed_h": 2.008,
+      "expected_h": 2.158,
+      "ftf": 0.858,
+      "sla": 0.953,
+      "case_mix_ratio": 0.91
+    },
+    {
+      "technician_id": "T027",
+      "jobs": 135,
+      "observed_h": 0.983,
+      "expected_h": 0.75,
+      "ftf": 0.8,
+      "sla": 0.978,
+      "case_mix_ratio": 1.13
+    },
+    {
+      "technician_id": "T028",
+      "jobs": 139,
+      "observed_h": 0.7,
+      "expected_h": 0.75,
+      "ftf": 0.899,
+      "sla": 0.957,
+      "case_mix_ratio": 0.82
+    },
+    {
+      "technician_id": "T029",
+      "jobs": 105,
+      "observed_h": 3.367,
+      "expected_h": 2.3,
+      "ftf": 0.771,
+      "sla": 0.905,
+      "case_mix_ratio": 1.41
+    },
+    {
+      "technician_id": "T030",
+      "jobs": 118,
+      "observed_h": 1.858,
+      "expected_h": 2.3,
+      "ftf": 0.814,
+      "sla": 1.0,
+      "case_mix_ratio": 0.88
+    },
+    {
+      "technician_id": "T031",
+      "jobs": 48,
+      "observed_h": 2.567,
+      "expected_h": 2.0,
+      "ftf": 0.875,
+      "sla": 0.854,
+      "case_mix_ratio": 1.07
+    },
+    {
+      "technician_id": "T032",
+      "jobs": 40,
+      "observed_h": 1.875,
+      "expected_h": 1.517,
+      "ftf": 0.7,
+      "sla": 0.975,
+      "case_mix_ratio": 1.06
+    },
+    {
+      "technician_id": "T033",
+      "jobs": 99,
+      "observed_h": 1.583,
+      "expected_h": 0.983,
+      "ftf": 0.818,
+      "sla": 0.929,
+      "case_mix_ratio": 1.1
+    }
+  ],
+  "ticket_classifier": {
+    "split": {
+      "train_until": "2026-05-30",
+      "n_train": 3711,
+      "n_test": 1817,
+      "classes": 24
+    },
+    "cv_best_C": 16,
+    "cv_macro_f1": 0.902,
+    "test": {
+      "majority": {
+        "accuracy": 0.2,
+        "macro_f1": 0.014
+      },
+      "keyword_rules": {
+        "accuracy": 0.823,
+        "macro_f1": 0.83
+      },
+      "tfidf_char_lr": {
+        "accuracy": 0.914,
+        "macro_f1": 0.869
+      }
+    },
+    "routing_specialty_accuracy": 0.924,
+    "by_language": {
+      "ar": {
+        "accuracy": 0.916,
+        "macro_f1": 0.875
+      },
+      "en": {
+        "accuracy": 0.911,
+        "macro_f1": 0.86
+      }
+    },
+    "vague_requests": {
+      "n": 148,
+      "accuracy": 0.02
+    },
+    "auto_route_at_confidence_0.5": {
+      "coverage": 0.921,
+      "accuracy_when_auto": 0.99,
+      "accuracy_when_manual": 0.028
+    },
+    "top_confusions": [
+      {
+        "fault_category": "Lighting failure",
+        "pred": "Drain blockage",
+        "n": 4
+      },
+      {
+        "fault_category": "Water leak",
+        "pred": "Socket / switch fault",
+        "n": 4
+      },
+      {
+        "fault_category": "Filter clogged",
+        "pred": "Drain blockage",
+        "n": 3
+      },
+      {
+        "fault_category": "No cooling",
+        "pred": "Drain blockage",
+        "n": 3
+      },
+      {
+        "fault_category": "Noise / vibration",
+        "pred": "Generator fails to start",
+        "n": 3
+      },
+      {
+        "fault_category": "Pipe leak",
+        "pred": "Low water pressure",
+        "n": 3
+      },
+      {
+        "fault_category": "No cooling",
+        "pred": "Water leak",
+        "n": 3
+      },
+      {
+        "fault_category": "Lighting failure",
+        "pred": "Generator fails to start",
+        "n": 3
+      }
+    ],
+    "caveat": "Tickets are generated from templates with typos, vague requests and mixed language; real tickets are more varied, so these scores are an upper bound."
+  },
+  "asset_risk": {
+    "split": {
+      "train_months": [
+        "2025-04-01",
+        "2026-01-31"
+      ],
+      "valid_months": [
+        "2026-02-01",
+        "2026-03-01",
+        "2026-04-01"
+      ],
+      "test_months": [
+        "2026-05-01",
+        "2026-06-01",
+        "2026-07-01",
+        "2026-08-01",
+        "2026-09-01",
+        "2026-10-01"
+      ],
+      "n_train": 5920,
+      "n_valid": 1776,
+      "n_test": 3552
+    },
+    "valid": {
+      "class_rate_baseline": {
+        "roc_auc": 0.531,
+        "pr_auc": 0.316,
+        "brier": 0.2074,
+        "precision_top10pct": 0.362,
+        "base_rate": 0.294
+      },
+      "logistic": {
+        "roc_auc": 0.63,
+        "pr_auc": 0.404,
+        "brier": 0.1991,
+        "precision_top10pct": 0.48,
+        "base_rate": 0.294
+      },
+      "xgboost": {
+        "roc_auc": 0.613,
+        "pr_auc": 0.385,
+        "brier": 0.2023,
+        "precision_top10pct": 0.401,
+        "base_rate": 0.294
+      }
+    },
+    "test": {
+      "class_rate_baseline": {
+        "roc_auc": 0.556,
+        "pr_auc": 0.386,
+        "brier": 0.23,
+        "precision_top10pct": 0.423,
+        "base_rate": 0.352
+      },
+      "logistic": {
+        "roc_auc": 0.619,
+        "pr_auc": 0.46,
+        "brier": 0.2195,
+        "precision_top10pct": 0.518,
+        "base_rate": 0.352,
+        "pr_auc_ci95": [
+          0.433,
+          0.489
+        ]
+      }
+    },
+    "best_model": "logistic",
+    "calibration": [
+      {
+        "mean_pred": 0.179,
+        "observed": 0.211,
+        "n": 356
+      },
+      {
+        "mean_pred": 0.237,
+        "observed": 0.239,
+        "n": 355
+      },
+      {
+        "mean_pred": 0.27,
+        "observed": 0.259,
+        "n": 355
+      },
+      {
+        "mean_pred": 0.3,
+        "observed": 0.335,
+        "n": 355
+      },
+      {
+        "mean_pred": 0.331,
+        "observed": 0.335,
+        "n": 355
+      },
+      {
+        "mean_pred": 0.359,
+        "observed": 0.361,
+        "n": 355
+      },
+      {
+        "mean_pred": 0.392,
+        "observed": 0.372,
+        "n": 355
+      },
+      {
+        "mean_pred": 0.431,
+        "observed": 0.397,
+        "n": 355
+      },
+      {
+        "mean_pred": 0.482,
+        "observed": 0.493,
+        "n": 355
+      },
+      {
+        "mean_pred": 0.588,
+        "observed": 0.517,
+        "n": 356
+      }
+    ],
+    "by_campus": {
+      "DMM": {
+        "roc_auc": 0.602,
+        "pr_auc": 0.439,
+        "brier": 0.2227,
+        "precision_top10pct": 0.473,
+        "base_rate": 0.352
+      },
+      "JED": {
+        "roc_auc": 0.657,
+        "pr_auc": 0.498,
+        "brier": 0.2128,
+        "precision_top10pct": 0.582,
+        "base_rate": 0.352
+      },
+      "RUH": {
+        "roc_auc": 0.609,
+        "pr_auc": 0.454,
+        "brier": 0.2213,
+        "precision_top10pct": 0.515,
+        "base_rate": 0.352
+      }
+    },
+    "by_building_type": {
+      "Clinic": {
+        "roc_auc": 0.595,
+        "pr_auc": 0.414,
+        "brier": 0.2171,
+        "precision_top10pct": 0.444,
+        "base_rate": 0.333
+      },
+      "Data center": {
+        "roc_auc": 0.555,
+        "pr_auc": 0.416,
+        "brier": 0.2243,
+        "precision_top10pct": 0.5,
+        "base_rate": 0.339
+      },
+      "Office": {
+        "roc_auc": 0.609,
+        "pr_auc": 0.432,
+        "brier": 0.218,
+        "precision_top10pct": 0.465,
+        "base_rate": 0.34
+      },
+      "Residential": {
+        "roc_auc": 0.661,
+        "pr_auc": 0.521,
+        "brier": 0.2144,
+        "precision_top10pct": 0.635,
+        "base_rate": 0.364
+      },
+      "Warehouse": {
+        "roc_auc": 0.62,
+        "pr_auc": 0.487,
+        "brier": 0.2246,
+        "precision_top10pct": 0.624,
+        "base_rate": 0.373
+      }
+    },
+    "logistic_std_coefficients": {
+      "age_years": 0.232,
+      "failures_90d": 0.233,
+      "failures_365d": 0.088,
+      "repeats_180d": -0.084,
+      "days_since_pm": 0.123,
+      "pm_overdue_days": -0.046,
+      "pm_history_known": 0.206,
+      "summer_next_30d": 0.138,
+      "pm_interval_days": -0.043
+    },
+    "ground_truth_recovery": {
+      "time_since_pm_positive": true,
+      "pm_overdue_coefficient_positive": false,
+      "age_positive": true,
+      "summer_positive": true,
+      "observed_failure_rate_overdue_vs_not": [
+        0.343,
+        0.316
+      ],
+      "share_asset_months_overdue": 0.08,
+      "note": "Age, summer and time since PM are recovered. The overdue-PM effect is weak in the panel because only a small share of asset-months are overdue at the month start and PM often happens during the month, so it is not reliably recovered."
+    },
+    "shap_top": [
+      {
+        "feature": "age_years",
+        "mean_abs_shap": 0.204
+      },
+      {
+        "feature": "failures_90d",
+        "mean_abs_shap": 0.1771
+      },
+      {
+        "feature": "summer_next_30d",
+        "mean_abs_shap": 0.1416
+      },
+      {
+        "feature": "criticality_Low",
+        "mean_abs_shap": 0.1123
+      },
+      {
+        "feature": "days_since_pm",
+        "mean_abs_shap": 0.098
+      },
+      {
+        "feature": "failures_365d",
+        "mean_abs_shap": 0.0756
+      },
+      {
+        "feature": "asset_class_Electrical panel",
+        "mean_abs_shap": 0.0728
+      },
+      {
+        "feature": "pm_history_known",
+        "mean_abs_shap": 0.0678
+      },
+      {
+        "feature": "asset_class_Water heater",
+        "mean_abs_shap": 0.0647
+      },
+      {
+        "feature": "repeats_180d",
+        "mean_abs_shap": 0.0628
+      },
+      {
+        "feature": "building_type_Office",
+        "mean_abs_shap": 0.0579
+      },
+      {
+        "feature": "building_type_Warehouse",
+        "mean_abs_shap": 0.051
+      }
+    ]
+  },
+  "ai4i_failure": {
+    "data_quality": {
+      "rows": 10000,
+      "duplicates": 0,
+      "missing": 0,
+      "failure_rate": 0.0339,
+      "failures_without_mode": 9,
+      "mode_flags_without_failure": 18,
+      "type_share": {
+        "L": 0.6,
+        "M": 0.3,
+        "H": 0.1
+      }
+    },
+    "split": {
+      "train": 8000,
+      "test": 2000,
+      "test_failures": 68
+    },
+    "cost_assumption": {
+      "missed_failure": 10.0,
+      "false_alarm": 1.0
+    },
+    "cv": {
+      "dummy_prior": {
+        "cv_pr_auc": 0.034,
+        "best_params": {
+          "clf__strategy": "prior"
+        },
+        "oof_threshold": 0.04
+      },
+      "logistic_raw": {
+        "cv_pr_auc": 0.446,
+        "best_params": {
+          "clf__C": 0.1
+        },
+        "oof_threshold": 0.78
+      },
+      "logistic_eng": {
+        "cv_pr_auc": 0.486,
+        "best_params": {
+          "clf__C": 0.1
+        },
+        "oof_threshold": 0.76
+      },
+      "random_forest": {
+        "cv_pr_auc": 0.894,
+        "best_params": {
+          "clf__max_features": 0.6,
+          "clf__min_samples_leaf": 1
+        },
+        "oof_threshold": 0.31
+      },
+      "xgboost": {
+        "cv_pr_auc": 0.878,
+        "best_params": {
+          "clf__max_depth": 5,
+          "clf__min_child_weight": 1
+        },
+        "oof_threshold": 0.34
+      }
+    },
+    "best_model": "random_forest",
+    "threshold": 0.31,
+    "test": {
+      "dummy_prior": {
+        "pr_auc": 0.034,
+        "roc_auc": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.0,
+        "cost": 680.0
+      },
+      "logistic_raw": {
+        "pr_auc": 0.38,
+        "roc_auc": 0.907,
+        "precision": 0.333,
+        "recall": 0.588,
+        "f1": 0.426,
+        "false_positive_rate": 0.0414,
+        "cost": 360.0
+      },
+      "logistic_eng": {
+        "pr_auc": 0.44,
+        "roc_auc": 0.931,
+        "precision": 0.36,
+        "recall": 0.662,
+        "f1": 0.466,
+        "false_positive_rate": 0.0414,
+        "cost": 310.0
+      },
+      "random_forest": {
+        "pr_auc": 0.881,
+        "roc_auc": 0.968,
+        "precision": 0.933,
+        "recall": 0.824,
+        "f1": 0.875,
+        "false_positive_rate": 0.0021,
+        "cost": 124.0,
+        "pr_auc_ci95": [
+          0.804,
+          0.941
+        ]
+      },
+      "xgboost": {
+        "pr_auc": 0.886,
+        "roc_auc": 0.987,
+        "precision": 0.753,
+        "recall": 0.809,
+        "f1": 0.78,
+        "false_positive_rate": 0.0093,
+        "cost": 148.0
+      }
+    },
+    "subgroups_by_product_type": {
+      "H": {
+        "pr_auc": 0.821,
+        "roc_auc": 0.994,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.667,
+        "false_positive_rate": 0.0048,
+        "cost": 21.0,
+        "n": 214,
+        "failures": 5
+      },
+      "L": {
+        "pr_auc": 0.889,
+        "roc_auc": 0.965,
+        "precision": 0.941,
+        "recall": 0.842,
+        "f1": 0.889,
+        "false_positive_rate": 0.0018,
+        "cost": 62.0,
+        "n": 1170,
+        "failures": 38
+      },
+      "M": {
+        "pr_auc": 0.869,
+        "roc_auc": 0.968,
+        "precision": 0.955,
+        "recall": 0.84,
+        "f1": 0.894,
+        "false_positive_rate": 0.0017,
+        "cost": 41.0,
+        "n": 616,
+        "failures": 25
+      }
+    },
+    "recall_by_failure_mode": {
+      "TWF": {
+        "failures": 10,
+        "caught": 1
+      },
+      "HDF": {
+        "failures": 29,
+        "caught": 28
+      },
+      "PWF": {
+        "failures": 13,
+        "caught": 13
+      },
+      "OSF": {
+        "failures": 16,
+        "caught": 16
+      },
+      "RNF": {
+        "failures": 4,
+        "caught": 0
+      }
+    },
+    "missed_failures": 12,
+    "false_alarms": 4,
+    "shap_importance": [
+      {
+        "feature": "rpm",
+        "mean_abs_shap": 0.1188
+      },
+      {
+        "feature": "power_w",
+        "mean_abs_shap": 0.1187
+      },
+      {
+        "feature": "wear_x_torque",
+        "mean_abs_shap": 0.0708
+      },
+      {
+        "feature": "torque_nm",
+        "mean_abs_shap": 0.0703
+      },
+      {
+        "feature": "temp_diff_k",
+        "mean_abs_shap": 0.0663
+      },
+      {
+        "feature": "tool_wear_min",
+        "mean_abs_shap": 0.0564
+      },
+      {
+        "feature": "air_temp_k",
+        "mean_abs_shap": 0.0233
+      },
+      {
+        "feature": "process_temp_k",
+        "mean_abs_shap": 0.0157
+      },
+      {
+        "feature": "type_L",
+        "mean_abs_shap": 0.0049
+      },
+      {
+        "feature": "type_M",
+        "mean_abs_shap": 0.0032
+      },
+      {
+        "feature": "type_H",
+        "mean_abs_shap": 0.0019
+      }
+    ]
+  }
+}
