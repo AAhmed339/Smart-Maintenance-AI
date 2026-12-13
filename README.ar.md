@@ -8,7 +8,15 @@
 
 > **مشروع شخصي ضمن ملف الأعمال.** جميع بيانات المرافق **اصطناعية** ينتجها محاكٍ موثّق (`src/smartmaint/generate.py`). لم تُستخدم أي بيانات من جهة عمل أو منشأة. نموذج أعطال الآلات مبني على بيانات AI4I 2020 العامة (UCI، بترخيص CC BY 4.0).
 
-![لوحة الإدارة](assets/screenshots/executive_ar.png)
+<!-- media:start -->
+**التوثيق:** [English](README.md) · العربية
+
+![عرض توضيحي للتطبيق](assets/demo/smart-maintenance-demo.gif)
+
+فيديو العرض الكامل بدقة 1080p (‏MP4): [assets/demo/smart-maintenance-demo.mp4](assets/demo/smart-maintenance-demo.mp4)
+
+**التطبيق المباشر:** لم يُنشر بعد. ملفات النشر على Streamlit Community Cloud جاهزة (انظر قسم النشر).
+<!-- media:end -->
 
 ## الأسئلة التي يجيب عنها المشروع
 
@@ -44,6 +52,26 @@
 - المصنّف مدرَّب على نصوص قوالب المحاكي، لذلك نتيجته حدٌّ أعلى. البلاغات المبهمة (مثل "أرسلوا فنيًا") دقتها 2% وتُحال إلى موظف.
 - نموذج الخطر يلتقط أثر العمر والصيف والمدة منذ الصيانة الوقائية، لكنه **لا يلتقط بثبات** أثر تأخر الصيانة الوقائية؛ لأن 8% فقط من أشهر الأصول متأخرة.
 - نموذج AI4I يفوّت معظم أعطال تآكل الأداة (1 من 10) والأعطال العشوائية (0 من 4).
+- التوجيه يربط كل نوع عطل بالتخصص الأكثر شيوعًا له. "تسرب المياه" يحدث غالبًا في المكيفات، لذلك يوجَّه تسرب السقف في دورة المياه إلى التكييف. في التطبيق الفعلي يجب أن يراعي التوجيه نوع الأصل أيضًا.
+
+## البيانات والمعالجة
+
+| المصدر | الحجم | الترخيص |
+|---|---|---|
+| بيانات مرافق اصطناعية من `generate.py` (البذرة 42، مدة 730 يومًا) | 10 مبانٍ، 592 أصلًا، 33 فنيًا، 8,470 أمر عمل | MIT |
+| بيانات AI4I 2020 من UCI | 10,000 سجل، نسبة الأعطال 3.4% | CC BY 4.0 |
+
+**خطوات المعالجة:**
+- 11 فحص جودة قبل التحميل (المفاتيح، وترتيب الأوقات، وتطابق التخصص، وروابط الأعطال المتكررة، وعدم وجود تكاليف سالبة).
+- حساب المدد وعلامات مستوى الخدمة في طرق عرض SQL.
+- توحيد الحروف العربية في نص البلاغ.
+- حذف أعلام نمط العطل من AI4I لمنع التسرب.
+
+القاموس الكامل للبيانات في [data/README.md](data/README.md).
+
+## التقنيات
+
+Python · pandas · scikit-learn · XGBoost · SHAP · SQLite · Streamlit · Plotly · pytest · GitHub Actions · Power BI (حزمة بناء)
 
 ## صفحات التطبيق
 
@@ -57,6 +85,37 @@
 | التقارير | تقرير يومي أو أسبوعي أو شهري مع المقارنة بالفترة السابقة، وتنزيله بصيغة Markdown |
 | البيانات والمنهجية | فحوص الجودة، والتحقق من استرجاع الحقيقة المعروفة، ومنفّذ SQL للقراءة فقط |
 
+<!-- gallery:start -->
+## صور التطبيق
+
+صور حقيقية من التطبيق بعرض 1920 بكسل، مأخوذة بأداة Playwright.
+
+### الواجهة العربية
+
+<table>
+<tr><td width="50%"><img src="assets/screenshots/ar/01_executive.png" alt="لوحة الإدارة: المؤشرات، الصيانة التصحيحية والوقائية شهريًا، مستوى الخدمة، التكلفة، أكثر الأعطال"><br><sub>لوحة الإدارة: المؤشرات، الصيانة التصحيحية والوقائية شهريًا، مستوى الخدمة، التكلفة، أكثر الأعطال</sub></td><td width="50%"><img src="assets/screenshots/ar/01_executive_filtered.png" alt="لوحة الإدارة بعد تصفية الفرع والتخصص"><br><sub>لوحة الإدارة بعد تصفية الفرع والتخصص</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/02_supervisor.png" alt="لوحة المشرف: الأوامر المفتوحة والمتأخرة وأداء الفنيين"><br><sub>لوحة المشرف: الأوامر المفتوحة والمتأخرة وأداء الفنيين</sub></td><td width="50%"><img src="assets/screenshots/ar/03_assets_risk.png" alt="الأصول والمخاطر: MTBF، الأعطال المتكررة، ترتيب خطر التعطل"><br><sub>الأصول والمخاطر: MTBF، الأعطال المتكررة، ترتيب خطر التعطل</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/04_ticket_triage.png" alt="فرز البلاغات: نوع العطل المتوقع والتوجيه ودرجة الثقة"><br><sub>فرز البلاغات: نوع العطل المتوقع والتوجيه ودرجة الثقة</sub></td><td width="50%"><img src="assets/screenshots/ar/04_ticket_triage_water_leak.png" alt="فرز بلاغ تسرب مياه من السقف، وُجّه إلى التكييف (انظر القيود)"><br><sub>فرز بلاغ تسرب مياه من السقف، وُجّه إلى التكييف (انظر القيود)</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/05_failure_prediction.png" alt="التنبؤ بأعطال الآلات (AI4I 2020) بمنزلقات الحساسات"><br><sub>التنبؤ بأعطال الآلات (AI4I 2020) بمنزلقات الحساسات</sub></td><td width="50%"><img src="assets/screenshots/ar/05_failure_prediction_alert.png" alt="ارتفاع العزم وتآكل الأداة يرفعان الاحتمال فوق عتبة التكلفة"><br><sub>ارتفاع العزم وتآكل الأداة يرفعان الاحتمال فوق عتبة التكلفة</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/06_reports.png" alt="التقارير اليومية والأسبوعية والشهرية مع المقارنة بالفترة السابقة"><br><sub>التقارير اليومية والأسبوعية والشهرية مع المقارنة بالفترة السابقة</sub></td><td width="50%"><img src="assets/screenshots/ar/06_reports_monthly.png" alt="التقرير الشهري"><br><sub>التقرير الشهري</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/07_data_method.png" alt="البيانات والمنهجية: فحوص الجودة والتحقق ومنفّذ SQL"><br><sub>البيانات والمنهجية: فحوص الجودة والتحقق ومنفّذ SQL</sub></td><td></td></tr>
+</table>
+
+### الواجهة الإنجليزية
+
+<table>
+<tr><td width="50%"><img src="assets/screenshots/en/01_executive.png" alt="لوحة الإدارة: المؤشرات، الصيانة التصحيحية والوقائية شهريًا، مستوى الخدمة، التكلفة، أكثر الأعطال"><br><sub>لوحة الإدارة: المؤشرات، الصيانة التصحيحية والوقائية شهريًا، مستوى الخدمة، التكلفة، أكثر الأعطال</sub></td><td width="50%"><img src="assets/screenshots/en/01_executive_filtered.png" alt="لوحة الإدارة بعد تصفية الفرع والتخصص"><br><sub>لوحة الإدارة بعد تصفية الفرع والتخصص</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/02_supervisor.png" alt="لوحة المشرف: الأوامر المفتوحة والمتأخرة وأداء الفنيين"><br><sub>لوحة المشرف: الأوامر المفتوحة والمتأخرة وأداء الفنيين</sub></td><td width="50%"><img src="assets/screenshots/en/03_assets_risk.png" alt="الأصول والمخاطر: MTBF، الأعطال المتكررة، ترتيب خطر التعطل"><br><sub>الأصول والمخاطر: MTBF، الأعطال المتكررة، ترتيب خطر التعطل</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/04_ticket_triage.png" alt="فرز البلاغات: نوع العطل المتوقع والتوجيه ودرجة الثقة"><br><sub>فرز البلاغات: نوع العطل المتوقع والتوجيه ودرجة الثقة</sub></td><td width="50%"><img src="assets/screenshots/en/04_ticket_triage_water_leak.png" alt="فرز بلاغ تسرب مياه من السقف، وُجّه إلى التكييف (انظر القيود)"><br><sub>فرز بلاغ تسرب مياه من السقف، وُجّه إلى التكييف (انظر القيود)</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/05_failure_prediction.png" alt="التنبؤ بأعطال الآلات (AI4I 2020) بمنزلقات الحساسات"><br><sub>التنبؤ بأعطال الآلات (AI4I 2020) بمنزلقات الحساسات</sub></td><td width="50%"><img src="assets/screenshots/en/05_failure_prediction_alert.png" alt="ارتفاع العزم وتآكل الأداة يرفعان الاحتمال فوق عتبة التكلفة"><br><sub>ارتفاع العزم وتآكل الأداة يرفعان الاحتمال فوق عتبة التكلفة</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/06_reports.png" alt="التقارير اليومية والأسبوعية والشهرية مع المقارنة بالفترة السابقة"><br><sub>التقارير اليومية والأسبوعية والشهرية مع المقارنة بالفترة السابقة</sub></td><td width="50%"><img src="assets/screenshots/en/06_reports_monthly.png" alt="التقرير الشهري"><br><sub>التقرير الشهري</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/07_data_method.png" alt="البيانات والمنهجية: فحوص الجودة والتحقق ومنفّذ SQL"><br><sub>البيانات والمنهجية: فحوص الجودة والتحقق ومنفّذ SQL</sub></td><td></td></tr>
+</table>
+
+<p><img src="assets/screenshots/ar/mobile_home.png" width="260" alt="الجوال"><br><sub>العرض على الجوال</sub></p>
+
+<!-- gallery:end -->
+
 ## التشغيل
 
 ```bash
@@ -66,6 +125,12 @@ streamlit run app/streamlit_app.py      # أضف ?lang=ar إلى الرابط
 pytest -q
 ```
 
+## النشر
+
+يعمل التطبيق على Streamlit Community Cloud مجانًا دون إعداد إضافي:
+- اختر New app ثم هذا المستودع، والفرع `main`، والملف `app/streamlit_app.py`، وإصدار Python ‏3.12.
+- عند أول تشغيل يُبنى مستودع SQLite من ملفات CSV الموجودة في `data/synthetic/`.
+
 ## Power BI
 
 المجلد `dashboards/powerbi/` **حزمة بناء وليس ملف PBIX**، ويضم مقاييس DAX وكود Power Query ومخطط الصفحات.
@@ -73,3 +138,4 @@ pytest -q
 **المؤلف:** أحمد مسفر الجابري · [ملف الأعمال](https://aahmed339.github.io)
 
 </div>
+
