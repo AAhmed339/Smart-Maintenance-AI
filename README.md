@@ -13,7 +13,7 @@
 
 Full 1080p walkthrough (MP4): [assets/demo/smart-maintenance-demo.mp4](assets/demo/smart-maintenance-demo.mp4)
 
-**Live app:** not deployed yet. The Streamlit Community Cloud setup is in this repo (see Deployment).
+**Live app:** [smart-maintenance-ai-hkcmv3h4djf5iaqnappfqok.streamlit.app](https://smart-maintenance-ai-hkcmv3h4djf5iaqnappfqok.streamlit.app) (Streamlit Community Cloud, no sign-in needed). The free tier sleeps after a period without visits; the first load then takes up to a minute.
 <!-- media:end -->
 
 ## Business questions
