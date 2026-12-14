@@ -4,16 +4,23 @@ version = "1.0.0"
 description = "Facility O&M analytics, ticket triage and failure prediction"
 requires-python = ">=3.11"
 dependencies = [
-    "pandas==2.2.3",
-    "numpy==2.1.3",
-    "scipy==1.14.1",
-    "scikit-learn==1.5.2",
-    "xgboost==2.1.3",
-    "shap==0.46.0",
-    "joblib==1.4.2",
-    "matplotlib==3.9.2",
-    "streamlit==1.40.2",
-    "plotly==5.24.1",
+    'pandas==2.2.3; python_version < "3.13"',
+    'pandas==2.3.3; python_version >= "3.13"',
+    'numpy==2.1.3; python_version < "3.13"',
+    'numpy==2.3.5; python_version >= "3.13"',
+    'scipy==1.14.1; python_version < "3.13"',
+    'scipy==1.16.3; python_version >= "3.13"',
+    'scikit-learn==1.5.2; python_version < "3.13"',
+    'scikit-learn==1.7.2; python_version >= "3.13"',
+    'xgboost==2.1.3; python_version < "3.13"',
+    'xgboost==3.1.3; python_version >= "3.13"',
+    'shap==0.46.0; python_version < "3.13"',
+    'shap==0.54.1; python_version >= "3.13"',
+    'joblib==1.4.2',
+    'matplotlib==3.9.2; python_version < "3.13"',
+    'matplotlib==3.10.9; python_version >= "3.13"',
+    'streamlit==1.40.2',
+    'plotly==5.24.1',
 ]
 
 [tool.ruff]
