@@ -6,7 +6,6 @@ Usage: python scripts/make_report.py --freq W [--end 2026-11-01] [--out reports/
 from __future__ import annotations
 
 import argparse
-import sqlite3
 import sys
 from pathlib import Path
 
@@ -26,7 +25,8 @@ def main() -> None:
     a = ap.parse_args()
     if not config.DB_PATH.exists():
         warehouse.build()
-    w = kpis.wo_frame(sqlite3.connect(config.DB_PATH))
+    with warehouse.connect(readonly=True) as con:
+        w = kpis.wo_frame(con)
     r = kpis.period_report(w, a.freq, pd.Timestamp(a.end) if a.end else None)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)

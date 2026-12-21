@@ -74,3 +74,16 @@ def test_ai4i_data_and_leakage_guard():
     X = d.drop(columns=["failure", "UDI", "Product ID", *ai4i.MODES])
     assert not set(ai4i.MODES) & set(X.columns)
     assert np.allclose(d.power_w, d.torque_nm * d.rpm * 2 * np.pi / 60)
+
+
+def test_confusion_counts_match_saved_metrics():
+    import json
+
+    from smartmaint import ai4i, config
+    m = json.loads((config.REPORTS / "metrics.json").read_text("utf-8"))["ai4i_failure"]
+    cm = ai4i.confusion_counts(m)
+    best, cost = m["test"][m["best_model"]], m["cost_assumption"]
+    assert sum(cm.values()) == m["split"]["test"]
+    assert round(cm["tp"] / (cm["tp"] + cm["fp"]), 3) == best["precision"]
+    assert round(cm["tp"] / (cm["tp"] + cm["fn"]), 3) == best["recall"]
+    assert cm["fn"] * cost["missed_failure"] + cm["fp"] * cost["false_alarm"] == best["cost"]

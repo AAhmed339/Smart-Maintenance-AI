@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-import sqlite3
 import sys
 from pathlib import Path
 
@@ -19,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from i18n import t  # noqa: E402
 
-from smartmaint import config, kpis, nlp  # noqa: E402
+from smartmaint import ai4i, config, kpis, nlp, warehouse  # noqa: E402
 
 st.set_page_config(page_title="Smart Maintenance AI", page_icon="🛠️", layout="wide")
 
@@ -61,20 +60,19 @@ div[role="radiogroup"] > label:has(input:checked) p {{ color: {CHAR}; font-weigh
 @st.cache_resource
 def db() -> str:
     if not config.DB_PATH.exists():
-        from smartmaint import warehouse
         warehouse.build()
     return str(config.DB_PATH)
 
 
 @st.cache_data
 def sql(q: str) -> pd.DataFrame:
-    with sqlite3.connect(db()) as con:
+    with warehouse.connect(db(), readonly=True) as con:
         return pd.read_sql_query(q, con)
 
 
 @st.cache_data
 def wo() -> pd.DataFrame:
-    with sqlite3.connect(db()) as con:
+    with warehouse.connect(db(), readonly=True) as con:
         w = kpis.wo_frame(con)
     w["campus"] = w.building_id.str[:3]
     return w
@@ -284,6 +282,22 @@ def page_fail(ar: bool) -> None:
                   "Power W = torque × rpm × 2π/60 (failure modes in the data depend on power, heat dissipation and wear × torque).")
     m = metrics().get("ai4i_failure", {})
     if m:
+        sec(t("cm_title", ar))
+        cm = ai4i.confusion_counts(m)
+        best, cost = m["test"][m["best_model"]], m["cost_assumption"]
+        a, b = st.columns([1, 1])
+        with a:
+            fig = go.Figure(go.Heatmap(
+                z=[[cm["tn"], cm["fp"]], [cm["fn"], cm["tp"]]], x=[t("cm_pred_ok", ar), t("cm_pred_fail", ar)], y=[t("cm_true_ok", ar), t("cm_true_fail", ar)],
+                text=[[f"{cm['tn']:,}", f"{cm['fp']:,}"], [f"{cm['fn']:,}", f"{cm['tp']:,}"]], texttemplate="%{text}", textfont={"size": 20},
+                colorscale=[[0, "#FFFFFF"], [0.02, "#FFE08A"], [1, AMBER]], showscale=False, hoverinfo="skip"))
+            fig.update_yaxes(autorange="reversed")
+            st.plotly_chart(style(fig, 300), use_container_width=True, config={"displayModeBar": False})
+        with b:
+            st.markdown(t("cm_text", ar).format(n=m["split"]["test"], pos=m["split"]["test_failures"], tp=cm["tp"], fn=cm["fn"], fp=cm["fp"],
+                                                 thr=m["threshold"], miss=cost["missed_failure"], fa=cost["false_alarm"],
+                                                 cost=cm["fn"] * cost["missed_failure"] + cm["fp"] * cost["false_alarm"],
+                                                 p=best["precision"], r=best["recall"]))
         sec(t("model_cmp", ar))
         st.dataframe(pd.DataFrame(m["test"]).T.drop(columns=["pr_auc_ci95"], errors="ignore"), use_container_width=True)
         a, b = st.columns(2)

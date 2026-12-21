@@ -2,6 +2,8 @@
 
 **Facility operations & maintenance analytics: SLA, MTTR/MTBF, costs, bilingual ticket triage and failure-risk models.**
 
+[![CI](https://github.com/AAhmed339/Smart-Maintenance-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/AAhmed339/Smart-Maintenance-AI/actions/workflows/ci.yml)
+
 [العربية](README.ar.md) · [Arabic learning guide](docs/GUIDE_AR.md) · [Data & licences](data/README.md)
 
 > **Personal portfolio project.** All facility data is **synthetic**, produced by a documented simulator (`src/smartmaint/generate.py`). No employer or organisational data is used. The machine-failure model uses the public AI4I 2020 dataset (UCI, CC BY 4.0).
@@ -60,7 +62,7 @@ The limits are part of the result:
 | Supervisor | open queue with overdue highlight, technician scorecard with case-mix ratio, building × specialty heatmap |
 | Assets & risk | MTBF by class, repeat-fault assets, current risk ranking with drivers |
 | Ticket triage | type a ticket in Arabic or English to get the top 3 categories, specialty, confidence and route decision |
-| Failure prediction | sensor sliders → AI4I failure probability vs the cost threshold |
+| Failure prediction | sensor sliders → AI4I failure probability vs the cost threshold; test-set confusion matrix with the cost it implies; model comparison, SHAP, recall by product type and failure mode |
 | Reports | daily, weekly or monthly report with period-over-period change; Markdown download |
 | Data & method | quality checks, ground-truth recovery, read-only SQL runner |
 
@@ -111,7 +113,7 @@ Real captures of the running app at 1920 px width, taken with Playwright.
 <tr><td width="50%"><img src="assets/screenshots/en/01_executive.png" alt="Executive dashboard: KPIs, monthly corrective vs PM, SLA by priority, cost, top faults"><br><sub>Executive dashboard: KPIs, monthly corrective vs PM, SLA by priority, cost, top faults</sub></td><td width="50%"><img src="assets/screenshots/en/01_executive_filtered.png" alt="Executive dashboard filtered to one campus and specialty"><br><sub>Executive dashboard filtered to one campus and specialty</sub></td></tr>
 <tr><td width="50%"><img src="assets/screenshots/en/02_supervisor.png" alt="Supervisor view: open queue, overdue work, technician scorecard"><br><sub>Supervisor view: open queue, overdue work, technician scorecard</sub></td><td width="50%"><img src="assets/screenshots/en/03_assets_risk.png" alt="Assets & risk: MTBF by class, repeat faults, failure-risk ranking"><br><sub>Assets & risk: MTBF by class, repeat faults, failure-risk ranking</sub></td></tr>
 <tr><td width="50%"><img src="assets/screenshots/en/04_ticket_triage.png" alt="Ticket triage: predicted fault type, route and confidence"><br><sub>Ticket triage: predicted fault type, route and confidence</sub></td><td width="50%"><img src="assets/screenshots/en/04_ticket_triage_water_leak.png" alt="Triage of a ceiling water leak, routed to HVAC (see Limitations)"><br><sub>Triage of a ceiling water leak, routed to HVAC (see Limitations)</sub></td></tr>
-<tr><td width="50%"><img src="assets/screenshots/en/05_failure_prediction.png" alt="Failure prediction (AI4I 2020) with sensor sliders"><br><sub>Failure prediction (AI4I 2020) with sensor sliders</sub></td><td width="50%"><img src="assets/screenshots/en/05_failure_prediction_alert.png" alt="High torque and tool wear push the probability above the cost threshold"><br><sub>High torque and tool wear push the probability above the cost threshold</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/en/05_failure_prediction.png" alt="Failure prediction (AI4I 2020) with sensor sliders"><br><sub>Failure prediction (AI4I 2020) with sensor sliders</sub></td><td width="50%"><img src="assets/screenshots/en/05_failure_prediction_alert.png" alt="High torque and tool wear push the probability above the cost threshold; test-set confusion matrix below"><br><sub>High torque and tool wear push the probability above the cost threshold; test-set confusion matrix below</sub></td></tr>
 <tr><td width="50%"><img src="assets/screenshots/en/06_reports.png" alt="Daily / weekly / monthly report with period-over-period change"><br><sub>Daily / weekly / monthly report with period-over-period change</sub></td><td width="50%"><img src="assets/screenshots/en/06_reports_monthly.png" alt="Monthly report"><br><sub>Monthly report</sub></td></tr>
 <tr><td width="50%"><img src="assets/screenshots/en/07_data_method.png" alt="Data & method: quality checks, ground-truth recovery, SQL runner"><br><sub>Data & method: quality checks, ground-truth recovery, SQL runner</sub></td><td></td></tr>
 </table>
@@ -122,7 +124,7 @@ Real captures of the running app at 1920 px width, taken with Playwright.
 <tr><td width="50%"><img src="assets/screenshots/ar/01_executive.png" alt="Executive dashboard: KPIs, monthly corrective vs PM, SLA by priority, cost, top faults"><br><sub>Executive dashboard: KPIs, monthly corrective vs PM, SLA by priority, cost, top faults</sub></td><td width="50%"><img src="assets/screenshots/ar/01_executive_filtered.png" alt="Executive dashboard filtered to one campus and specialty"><br><sub>Executive dashboard filtered to one campus and specialty</sub></td></tr>
 <tr><td width="50%"><img src="assets/screenshots/ar/02_supervisor.png" alt="Supervisor view: open queue, overdue work, technician scorecard"><br><sub>Supervisor view: open queue, overdue work, technician scorecard</sub></td><td width="50%"><img src="assets/screenshots/ar/03_assets_risk.png" alt="Assets & risk: MTBF by class, repeat faults, failure-risk ranking"><br><sub>Assets & risk: MTBF by class, repeat faults, failure-risk ranking</sub></td></tr>
 <tr><td width="50%"><img src="assets/screenshots/ar/04_ticket_triage.png" alt="Ticket triage: predicted fault type, route and confidence"><br><sub>Ticket triage: predicted fault type, route and confidence</sub></td><td width="50%"><img src="assets/screenshots/ar/04_ticket_triage_water_leak.png" alt="Triage of a ceiling water leak, routed to HVAC (see Limitations)"><br><sub>Triage of a ceiling water leak, routed to HVAC (see Limitations)</sub></td></tr>
-<tr><td width="50%"><img src="assets/screenshots/ar/05_failure_prediction.png" alt="Failure prediction (AI4I 2020) with sensor sliders"><br><sub>Failure prediction (AI4I 2020) with sensor sliders</sub></td><td width="50%"><img src="assets/screenshots/ar/05_failure_prediction_alert.png" alt="High torque and tool wear push the probability above the cost threshold"><br><sub>High torque and tool wear push the probability above the cost threshold</sub></td></tr>
+<tr><td width="50%"><img src="assets/screenshots/ar/05_failure_prediction.png" alt="Failure prediction (AI4I 2020) with sensor sliders"><br><sub>Failure prediction (AI4I 2020) with sensor sliders</sub></td><td width="50%"><img src="assets/screenshots/ar/05_failure_prediction_alert.png" alt="High torque and tool wear push the probability above the cost threshold; test-set confusion matrix below"><br><sub>High torque and tool wear push the probability above the cost threshold; test-set confusion matrix below</sub></td></tr>
 <tr><td width="50%"><img src="assets/screenshots/ar/06_reports.png" alt="Daily / weekly / monthly report with period-over-period change"><br><sub>Daily / weekly / monthly report with period-over-period change</sub></td><td width="50%"><img src="assets/screenshots/ar/06_reports_monthly.png" alt="Monthly report"><br><sub>Monthly report</sub></td></tr>
 <tr><td width="50%"><img src="assets/screenshots/ar/07_data_method.png" alt="Data & method: quality checks, ground-truth recovery, SQL runner"><br><sub>Data & method: quality checks, ground-truth recovery, SQL runner</sub></td><td></td></tr>
 </table>
@@ -158,11 +160,15 @@ The app runs on Streamlit Community Cloud (free) with no extra setup. Choose New
 - **Validation:** cross-validation and tuning (GridSearchCV); bootstrap CIs; calibration deciles; cost-based threshold chosen on out-of-fold predictions.
 - **Fairness and slices:** classifier by language and for vague requests; risk by campus and building type; AI4I by product type and failure mode.
 - **Explainability:** SHAP for AI4I and the risk model; standardised logistic coefficients.
-- **Engineering:** 16 tests (determinism, quality checks, SQL vs Python, no future information); CI; pinned dependencies; no secrets. Seed 42 throughout.
+- **Engineering:** 21 tests (determinism, quality checks, SQL vs Python, no future information, every named SQL query, EN/AR string coverage, read-only app connections, confusion counts that reproduce the saved precision, recall and cost); CI; pinned dependencies; no secrets. Seed 42 throughout.
+- **App safety:** the dashboard opens the warehouse read-only and only runs the named queries in `sql/03_analysis.sql`; every connection is closed after use.
 
 ## Licence
 
 Code is MIT. The AI4I 2020 data is CC BY 4.0 (Matzka, 2020, DOI 10.24432/C5HS5C).
 
-**Author:** Ahmed Mesfer Aljabri · [Portfolio](https://aahmed339.github.io)
+## Author
+
+**Ahmed Aljabri** · Data Analytics | Business Intelligence | Artificial Intelligence
+[GitHub](https://github.com/AAhmed339) · [Portfolio](https://aahmed339.github.io)
 
