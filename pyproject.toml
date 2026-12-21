@@ -33,3 +33,7 @@ ignore = ["E702", "E501", "B905", "B008", "B023"]  # long bilingual strings and 
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+filterwarnings = [
+    # The committed models were saved with scikit-learn 1.5.2; newer releases load them through _sklearn_compat.
+    "ignore::sklearn.exceptions.InconsistentVersionWarning",
+]

@@ -88,6 +88,7 @@ def main() -> int:
         pd.read_sql(f"SELECT * FROM {name}", con).to_csv(config.EXPORT_DIR / f"{name}.csv", index=False, encoding="utf-8-sig")
     pd.read_sql("SELECT * FROM v_wo", con).to_csv(config.EXPORT_DIR / "fact_work_order.csv", index=False, encoding="utf-8-sig")
     current.to_csv(config.EXPORT_DIR / "asset_risk_latest.csv", index=False)
+    con.close()
 
     metrics = {"data_quality": qc, "kpis": headline, "reports": reports,
                "technician_case_mix": casemix.to_dict(orient="records"),

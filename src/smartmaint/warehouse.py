@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import sqlite3
+from collections.abc import Iterator
+from contextlib import contextmanager
 from pathlib import Path
 
 import pandas as pd
@@ -11,6 +13,20 @@ from . import config, generate
 
 TABLES = ["buildings", "assets", "technicians", "parts", "faults", "work_orders", "parts_usage"]
 DATES = ["created_at", "responded_at", "completed_at", "closed_at"]
+
+
+@contextmanager
+def connect(db: Path = config.DB_PATH, readonly: bool = False) -> Iterator[sqlite3.Connection]:
+    """Open the warehouse and always close it. ``readonly`` opens it with SQLite's ``mode=ro``.
+
+    ``with sqlite3.connect(...)`` alone only commits or rolls back; it leaves the connection open.
+    """
+    con = sqlite3.connect(f"{Path(db).resolve().as_uri()}?mode=ro", uri=True) if readonly else sqlite3.connect(db)
+    try:
+        with con:
+            yield con
+    finally:
+        con.close()
 
 
 def load(synth: Path = config.SYNTH) -> dict[str, pd.DataFrame]:
@@ -65,7 +81,7 @@ def build(db: Path = config.DB_PATH, synth: Path = config.SYNTH) -> tuple[dict[s
     w["first_time_fix"] = w.first_time_fix.map({True: 1, False: 0, "True": 1, "False": 0})
     w["waited_for_parts"] = w.waited_for_parts.astype(int)
     pu = t["parts_usage"].assign(stock_out=lambda x: x.stock_out.astype(int))
-    with sqlite3.connect(db) as con:
+    with connect(db) as con:
         con.executescript((config.ROOT / "sql" / "01_schema.sql").read_text("utf-8"))
         for name, df in (("dim_building", t["buildings"]), ("dim_asset", t["assets"]), ("dim_technician", t["technicians"]),
                          ("dim_fault", t["faults"]), ("dim_part", t["parts"]), ("dim_date", dim_date(t["work_orders"])),
