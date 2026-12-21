@@ -31,12 +31,21 @@ S: dict[str, tuple[str, str]] = {
     "auto": ("Auto-route", "توجيه تلقائي"), "manual": ("Send to manual triage (low confidence)", "تحويل للفرز اليدوي (ثقة منخفضة)"),
     "sensors": ("Machine readings", "قراءات الآلة"), "predict": ("Predict", "تنبؤ"),
     "fail_prob": ("Failure probability", "احتمال العطل"), "alert": ("Raise maintenance alert", "إصدار تنبيه صيانة"), "ok": ("No alert", "لا تنبيه"),
+    "cm_title": ("Confusion matrix at the cost threshold (test set)", "مصفوفة الالتباس عند عتبة التكلفة (بيانات الاختبار)"),
+    "cm_true_ok": ("Actual: no failure", "الفعلي: لا عطل"), "cm_true_fail": ("Actual: failure", "الفعلي: عطل"),
+    "cm_pred_ok": ("Predicted: no alert", "المتوقع: لا تنبيه"), "cm_pred_fail": ("Predicted: alert", "المتوقع: تنبيه"),
+    "cm_text": ("Of **{n:,}** held-out machine records, **{pos}** failed. At threshold **{thr:.2f}** the model caught **{tp}** "
+                "(recall {r:.1%}) and missed **{fn}**, with **{fp}** false alarms (precision {p:.1%}). "
+                "With a missed failure costing {miss:.0f}× a false alarm, the test cost is **{cost:.0f}** units.",
+                "من أصل **{n:,}** سجل اختبار لم يرها النموذج أثناء التدريب، تعطّل **{pos}**. عند العتبة **{thr:.2f}** اكتشف النموذج **{tp}** "
+                "(نسبة الاكتشاف {r:.1%}) وفاته **{fn}**، مع **{fp}** إنذارات كاذبة (الدقة {p:.1%}). "
+                "وبافتراض أن العطل الفائت يكلف {miss:.0f} أضعاف الإنذار الكاذب، تبلغ تكلفة الاختبار **{cost:.0f}** وحدة."),
     "model_cmp": ("Model comparison (test set, 2,000 records)", "مقارنة النماذج (بيانات الاختبار، 2000 سجل)"),
     "report_type": ("Report", "التقرير"), "daily": ("Daily", "يومي"), "weekly": ("Weekly", "أسبوعي"), "monthly_r": ("Monthly", "شهري"),
     "end_date": ("Period ends on (exclusive)", "نهاية الفترة (غير مشمولة)"), "download": ("Download report", "تنزيل التقرير"),
     "quality": ("Data-quality checks", "فحوص جودة البيانات"), "sql": ("Run a SQL query", "تشغيل استعلام SQL"),
-    "footer": ("Personal portfolio project by Ahmed Mesfer Aljabri. Synthetic facility data (documented generator); AI4I 2020 dataset © its authors, CC BY 4.0.",
-               "مشروع شخصي ضمن معرض أعمال أحمد مسفر الجابري. بيانات مرافق مولّدة بمحاكٍ موثق؛ وبيانات AI4I 2020 لمؤلفيها بترخيص CC BY 4.0."),
+    "footer": ("Personal portfolio project by Ahmed Aljabri. Synthetic facility data (documented generator); AI4I 2020 dataset © its authors, CC BY 4.0.",
+               "مشروع شخصي ضمن معرض أعمال أحمد الجابري. بيانات مرافق مولّدة بمحاكٍ موثق؛ وبيانات AI4I 2020 لمؤلفيها بترخيص CC BY 4.0."),
 }
 
 

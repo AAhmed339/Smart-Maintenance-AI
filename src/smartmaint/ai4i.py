@@ -144,3 +144,11 @@ def shap_values(model: Pipeline, X: pd.DataFrame, n: int = 1500, seed: int = 42)
         sv = sv[:, :, 1]
     imp = pd.DataFrame({"feature": names, "mean_abs_shap": np.abs(sv).mean(axis=0)}).sort_values("mean_abs_shap", ascending=False)
     return imp.reset_index(drop=True), sv, pd.DataFrame(Xt, columns=names)
+
+
+def confusion_counts(m: dict) -> dict[str, int]:
+    """Test-set confusion counts at the chosen threshold, rebuilt from the saved metrics (no refit needed)."""
+    n, pos = m["split"]["test"], m["split"]["test_failures"]
+    fn, fp = m["missed_failures"], m["false_alarms"]
+    tp = pos - fn
+    return {"tp": tp, "fn": fn, "fp": fp, "tn": n - pos - fp}
